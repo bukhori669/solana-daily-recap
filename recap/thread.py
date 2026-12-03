@@ -1,11 +1,25 @@
 """Build a 5 to 7 post X thread from facts + insights (deterministic)."""
 from __future__ import annotations
 
+import re
+import urllib.parse
 from datetime import datetime
 
 from . import fmt
 
 LIMIT = 280
+URL = re.compile(r"https?://\S+")
+
+
+def xlen(text: str) -> int:
+    """Length as X counts it: every link is shortened to 23 characters (t.co)."""
+    return len(URL.sub("x" * 23, text))
+
+
+def blink_url(site_url: str, date: str) -> str:
+    """dial.to Blink link for the 'Stamp today's recap' Solana Action."""
+    action = f"{site_url.rstrip('/')}/api/actions/stamp?date={date}"
+    return "https://dial.to/?action=" + urllib.parse.quote("solana-action:" + action, safe="")
 
 
 def _fit(lines: list[str], head: str = "", tail: str = "") -> str:
@@ -13,8 +27,8 @@ def _fit(lines: list[str], head: str = "", tail: str = "") -> str:
     body = list(lines)
     while True:
         txt = "\n".join(([head] if head else []) + body + ([tail] if tail else []))
-        if len(txt) <= LIMIT or len(body) <= 1:
-            return txt[:LIMIT]
+        if xlen(txt) <= LIMIT or len(body) <= 1:
+            return txt
         body.pop()
 
 
@@ -71,6 +85,7 @@ def build_thread(f: dict, insights: list[dict], date_str: str, site_url: str = "
             take.append(f"• {by[k]['short']}")
     tail = "Not financial advice. Data provided by CoinGecko, on-chain data by GeckoTerminal."
     if site_url:
-        tail = f"Full dashboard + your wallet recap: {site_url}\n\n" + tail
+        tail = (f"Dashboard + your wallet recap: {site_url}\n"
+                f"Stamp today's recap onchain (Blink): {blink_url(site_url, date_str)}\n\n" + tail)
     posts.append(_fit(take, tail="\n" + tail))
     return posts

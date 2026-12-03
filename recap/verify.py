@@ -112,6 +112,7 @@ def verify(cfg, date: str) -> bool:
     unexplained = []
     for post in thread.split("\n\n---\n\n"):
         body = re.sub(r"^\d+/ ", "", post.strip())  # thread markers like "3/"
+        body = re.sub(r"https?://\S+", "", body)  # links (dashboard / Blink) carry no data
         for tok in re.findall(r"[(]?[+-]?[$]?\d[\d,]*(?:\.\d+)?[%KMBThd]?\+?[)]?", body):
             t = tok.strip("()").rstrip(",.")
             if t in allowed or t in static or t in date_bits:

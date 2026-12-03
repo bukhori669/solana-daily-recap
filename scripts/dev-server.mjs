@@ -20,6 +20,8 @@ const types = { ".html": "text/html", ".js": "text/javascript", ".css": "text/cs
 const handlers = {
   "/api/rpc": (await import(join(root, "api/rpc.js"))).default,
   "/api/prices": (await import(join(root, "api/prices.js"))).default,
+  "/api/stamps": (await import(join(root, "api/stamps.js"))).default,
+  "/api/actions/stamp": (await import(join(root, "api/actions/stamp.js"))).default,
 };
 
 const port = Number(process.argv[2] || process.env.PORT || 8787);
@@ -33,6 +35,11 @@ createServer(async (req, res) => {
     const data = await readFile(file);
     const range = req.headers.range;
     res.setHeader("content-type", types[extname(file)] || "application/octet-stream");
+    if (path === "/actions.json" || path.endsWith("/card.png")) {
+      // actions.json must be CORS-readable by Blink clients (mirrors vercel.json headers)
+      const { ACTIONS_CORS_HEADERS } = await import("@solana/actions");
+      for (const [k, v] of Object.entries(ACTIONS_CORS_HEADERS)) if (k !== "Content-Type") res.setHeader(k, v);
+    }
     res.setHeader("accept-ranges", "bytes");
     if (range) {
       const [s, e] = range.replace("bytes=", "").split("-");

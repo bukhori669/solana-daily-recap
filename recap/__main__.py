@@ -2,8 +2,10 @@
 from __future__ import annotations
 
 import argparse
+import hashlib
 import json
 import os
+import re
 import sys
 from datetime import datetime, timezone
 
@@ -51,7 +53,8 @@ def cmd_generate(args):
         "video": None,
     }
     (day_dir / "thread.txt").write_text("\n\n---\n\n".join(thread) + "\n")
-    print(f"  thread: {len(thread)} posts, max {max(len(p) for p in thread)} chars")
+    from .thread import xlen
+    print(f"  thread: {len(thread)} posts, max {max(xlen(p) for p in thread)} chars (as X counts)")
 
     if not args.no_video:
         print("[3/4] Rendering video")
@@ -62,6 +65,8 @@ def cmd_generate(args):
         print("[3/4] Video skipped (--no-video)")
 
     (day_dir / "recap.json").write_text(json.dumps(recap, indent=1))
+    from .card import render_card
+    render_card(recap, day_dir / "card.png", cfg)
     print("[4/4] Updating archive index")
     update_index(cfg)
     print(f"Done: {day_dir}")
@@ -73,7 +78,10 @@ def update_index(cfg):
         f = d / "recap.json"
         if d.is_dir() and f.exists():
             r = json.loads(f.read_text())
-            days.append({"date": r["date"], "generated_at": r["generated_at"],
+            v = d / "verification.txt"
+            vm = re.search(r"(\d+) checks passed, (\d+) failed", v.read_text()) if v.exists() else None
+            days.append({"sha256": hashlib.sha256(f.read_bytes()).hexdigest(),
+                         "verified": bool(vm and vm.group(2) == "0"),"date": r["date"], "generated_at": r["generated_at"],
                          "sol_price": r["sol"]["price"], "sol_change_24h": r["sol"]["change_24h"],
                          "has_video": bool(r.get("video"))})
     (cfg.web_data_dir / "index.json").write_text(json.dumps({"days": days}, indent=1))
@@ -91,9 +99,18 @@ def cmd_video(args):
 
 
 def cmd_verify(args):
+    import re
+    from .card import render_card
     from .verify import verify
     cfg = get_config()
     ok = verify(cfg, args.date)
+    day_dir = cfg.web_data_dir / args.date
+    m = re.search(r"(\d+) checks passed, (\d+) failed", (day_dir / "verification.txt").read_text())
+    if m:  # refresh the Blink card with the check result (recap.json itself is untouched)
+        total = int(m.group(1)) + int(m.group(2))
+        render_card(json.loads((day_dir / "recap.json").read_text()), day_dir / "card.png", cfg,
+                    checks=f"{m.group(1)}/{total} checks" if ok else None)
+    update_index(cfg)
     sys.exit(0 if ok else 1)
 
 
@@ -111,6 +128,11 @@ def main():
     v.add_argument("--no-audio", action="store_true")
     v.add_argument("--seconds", type=float, default=60)
     v.set_defaults(fn=cmd_video)
+    k = sub.add_parser("card", help="re-render the Blink icon card for a recap")
+    k.add_argument("date")
+    k.set_defaults(fn=lambda a: __import__("recap.card", fromlist=["render_card"]).render_card(
+        json.loads((get_config().web_data_dir / a.date / "recap.json").read_text()),
+        get_config().web_data_dir / a.date / "card.png", get_config()))
     c = sub.add_parser("verify", help="check a recap's numbers against its raw API responses")
     c.add_argument("date")
     c.set_defaults(fn=cmd_verify)

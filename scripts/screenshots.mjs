@@ -24,6 +24,14 @@ if (wallet) {
   await page.evaluate(() => window.scrollBy(0, -70));
   await page.screenshot({ path: "docs/screenshots/03-wallet-recap.png" });
 }
+if (wallet) {
+  await page.fill("#vprev", wallet);
+  await page.click("#vpreview");
+  await page.waitForSelector("#vout .vres", { timeout: 60000 });
+  await page.evaluate(() => document.querySelector("#verify").scrollIntoView({ block: "start" }));
+  await page.evaluate(() => window.scrollBy(0, -70));
+  await page.screenshot({ path: "docs/screenshots/05-onchain-proof.png" });
+}
 await page.evaluate(() => document.querySelector("#thread").closest("section").scrollIntoView({ block: "start" }));
 await page.evaluate(() => window.scrollBy(0, -70));
 await page.screenshot({ path: "docs/screenshots/04-thread-video.png" });

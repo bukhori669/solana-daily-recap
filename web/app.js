@@ -43,7 +43,9 @@ async function init() {
 }
 
 async function load(day) {
-  recap = await (await fetch(`data/${day}/recap.json`, { cache: "no-store" })).json();
+  const bytes = await (await fetch(`data/${day}/recap.json`, { cache: "no-store" })).arrayBuffer();
+  recap = JSON.parse(new TextDecoder().decode(bytes));
+  setupVerify(day, bytes);
   const r = recap, s = r.sol, g = r.global, e = r.ecosystem;
   const t = new Date(r.generated_at);
   $("#asof").textContent = `${t.toUTCString().slice(5, 16)} · as of ${t.toISOString().slice(11, 16)} UTC`;
@@ -228,6 +230,55 @@ $("#connect").onclick = async () => {
     const pk = (r?.publicKey || p.publicKey).toString();
     $("#waddr").value = pk; walletRecap(pk);
   } catch (e) { $("#wout").innerHTML = `<p class="err">Wallet connection cancelled.</p>`; }
+};
+
+// ---------------- Onchain proof (Solana Action / Blink) ----------------
+let recapSha = "";
+async function setupVerify(day, bytes) {
+  const h = await crypto.subtle.digest("SHA-256", bytes);
+  recapSha = [...new Uint8Array(h)].map((b) => b.toString(16).padStart(2, "0")).join("");
+  $("#vhash").textContent = recapSha;
+  const action = `${location.origin}/api/actions/stamp?date=${day}`;
+  $("#vaction").textContent = action;
+  $("#vjson").href = action;
+  $("#vdial").href = `https://dial.to/?action=${encodeURIComponent("solana-action:" + action)}`;
+  $("#vcard").src = `data/${day}/card.png`;
+  $("#vout").innerHTML = "";
+}
+
+function stampHtml(s, cluster) {
+  const exp = s.signature ? `https://explorer.solana.com/tx/${s.signature}${cluster === "devnet" ? "?cluster=devnet" : ""}` : null;
+  const when = s.blockTime ? new Date(s.blockTime * 1000).toISOString().replace("T", " ").slice(0, 16) + " UTC" : "not sent (unsigned preview)";
+  return `<div class="vres">${s.match ? '<span class="ok">✔ Hash matches the published recap</span>' : `<span class="no">✘ ${esc(s.reason || "hash does not match")}</span>`}
+    <div>Signer: <code>${esc(s.feePayer)}</code></div><div>When: ${esc(when)}${s.err ? ` · <span class="no">tx failed</span>` : ""}</div>
+    <div>Memo: <code>${esc(s.memo || "none")}</code></div>
+    <div>Tip: ${s.tipLamports ? (s.tipLamports / 1e9) + " SOL to <code>" + esc(s.tipTo) + "</code>" : "none"}</div>
+    ${exp ? `<div><a href="${exp}" target="_blank" rel="noopener">View on Solana Explorer</a></div>` : ""}</div>`;
+}
+
+async function showStamps(promise, cluster) {
+  $("#vout").innerHTML = `<p class="muted">Checking Solana ${cluster}…</p>`;
+  try {
+    const r = await promise;
+    const j = await r.json();
+    if (!r.ok) throw new Error(j.error || "lookup failed");
+    if (!j.stamps.length) { $("#vout").innerHTML = `<div class="vres">No stamps for this day on ${esc(cluster)} yet. Reference key <code>${esc(j.reference)}</code>.</div>`; return; }
+    $("#vout").innerHTML = (j.source === "unsigned transaction" ? `<p class="muted small">This is the exact transaction the Blink asks a wallet to sign: ComputeBudget, System transfer (tip or 0 to self, with reference keys), Memo.</p>` : "") +
+      j.stamps.map((s) => stampHtml(s, cluster)).join("");
+  } catch (e) { $("#vout").innerHTML = `<p class="err">${esc(e.message)}</p>`; }
+}
+
+$("#vfind").onclick = () => { const c = $("#vcluster").value; showStamps(fetch(`api/stamps?date=${recap.date}&cluster=${c}`), c); };
+$("#vform").onsubmit = (e) => { e.preventDefault(); const c = $("#vcluster").value; showStamps(fetch(`api/stamps?signature=${encodeURIComponent($("#vsig").value.trim())}&cluster=${c}`), c); };
+$("#vpreview").onclick = async () => {
+  const c = $("#vcluster").value, account = $("#vprev").value.trim() || $("#waddr").value.trim();
+  if (!account) { $("#vout").innerHTML = `<p class="muted">Enter a wallet address to preview.</p>`; return; }
+  showStamps((async () => {
+    const r = await fetch(`api/actions/stamp?date=${recap.date}&tip=0${c === "devnet" ? "&cluster=devnet" : ""}`, { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify({ account }) });
+    const j = await r.json();
+    if (!r.ok) return new Response(JSON.stringify({ error: j.message }), { status: 400 });
+    return fetch(`api/stamps?cluster=${c}`, { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify({ transaction: j.transaction }) });
+  })(), c);
 };
 
 init().catch((e) => { $("#asof").textContent = "Could not load recap data: " + e.message; });

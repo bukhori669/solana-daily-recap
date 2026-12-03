@@ -8,10 +8,17 @@
     "dev": "node scripts/dev-server.mjs 8787",
     "generate": "python3 -m recap generate",
     "verify": "python3 -m recap verify",
-    "screenshots": "node scripts/screenshots.mjs"
+    "screenshots": "node scripts/screenshots.mjs",
+    "test:action": "node scripts/test-action.mjs"
   },
-  "engines": { "node": ">=18" },
+  "engines": {
+    "node": ">=18"
+  },
   "devDependencies": {
     "playwright-core": "^1.49.0"
+  },
+  "dependencies": {
+    "@solana/actions": "^1.6.6",
+    "@solana/web3.js": "^1.99.0"
   }
 }

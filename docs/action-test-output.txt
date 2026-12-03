@@ -1,0 +1,198 @@
+recap 2026-12-03 sha256 c2db0960808e4e34faa326b9ebfcffe002fd48a5fcde3fb664bff9a286f15a31
+
+PASS  actions.json served with CORS *
+PASS  actions.json maps paths to /api/actions  [{"pathPattern":"/stamp","apiPath":"/api/actions/stamp"},{"pathPattern":"/api/actions/**","apiPath":"/api/actions/**"}]
+PASS  OPTIONS preflight 200 with CORS methods
+
+=== cluster mainnet-beta ===
+PASS  GET 200
+PASS  X-Action-Version header  2.4
+PASS  X-Blockchain-Ids header  solana:5eykt4UsFv8P8NJdTREpY1vzqKqZKvdp
+PASS  GET CORS *
+PASS  GET has type/title/description/label
+PASS  icon is an absolute PNG URL  http://localhost:8787/data/2026-12-03/card.png
+PASS  icon resolves to image/png
+PASS  links.actions has 4 actions  Stamp it | Stamp + tip 0.01 SOL | Stamp + tip 0.05 SOL | Stamp + tip
+PASS  every linked action is a transaction with a relative href
+PASS  POST 200 transaction [Stamp it / funded mainnet acct]
+PASS    fee payer = account
+PASS    unsigned (user signs in wallet)
+PASS    has recent blockhash  B1ckgQnGGDh3Zs9bX6afM7ELbfH9FvTnLeA66W1ytTDh
+PASS    instructions = [ComputeBudget, System.transfer, Memo]
+PASS    transfer carries the date reference key  BvLD35KLVigP8sveosmLfUBt2ow8L6L4SNVa2wvMGnH
+PASS    memo = recap date + SHA-256 of served recap.json  solana-daily-recap|v1|2026-12-03|sha256=c2db0960808e4e34faa326b9ebfcffe002fd48a5fcde3fb664bff9a286f15a31
+        tip lamports 0 -> 5tzFkiKscXHK5ZXCGbXZxdw7gTjjD1mBwuoFbhUvuAi9
+        simulate: err=null units=52037
+          Program ComputeBudget111111111111111111111111111111 invoke [1]
+          Program ComputeBudget111111111111111111111111111111 success
+          Program 11111111111111111111111111111111 invoke [1]
+          Program 11111111111111111111111111111111 success
+          Program MemoSq4gqABAXKb96qnH8TysNcWxMyWCqXgDLGmfcHr invoke [1]
+          Program log: Signed by 5tzFkiKscXHK5ZXCGbXZxdw7gTjjD1mBwuoFbhUvuAi9
+          Program log: Memo (len 104): "solana-daily-recap|v1|2026-12-03|sha256=c2db0960808e4e34faa326b9ebfcffe002fd48a5fcde3fb664bff9a286f15a31"
+          Program MemoSq4gqABAXKb96qnH8TysNcWxMyWCqXgDLGmfcHr consumed 51737 of 79700 compute units
+          Program MemoSq4gqABAXKb96qnH8TysNcWxMyWCqXgDLGmfcHr success
+PASS    simulation succeeds and memo program logs the stamp
+PASS    /api/stamps decodes the tx and the hash matches the published recap
+PASS  POST 200 transaction [Stamp it / random acct]
+PASS    fee payer = account
+PASS    unsigned (user signs in wallet)
+PASS    has recent blockhash  3CEjLP2eBq3hhvrf1z2JFzKnTfUcGRC3EHdYPpuizHDL
+PASS    instructions = [ComputeBudget, System.transfer, Memo]
+PASS    transfer carries the date reference key  BvLD35KLVigP8sveosmLfUBt2ow8L6L4SNVa2wvMGnH
+PASS    memo = recap date + SHA-256 of served recap.json  solana-daily-recap|v1|2026-12-03|sha256=c2db0960808e4e34faa326b9ebfcffe002fd48a5fcde3fb664bff9a286f15a31
+        tip lamports 0 -> CfidQAeXyFrjSM5V8QvCcM9y88grh3vqJQh6JSyAiT5X
+        simulate: err="AccountNotFound" units=0
+PASS    random unfunded acct: fails only for missing fee funds  "AccountNotFound"
+PASS  POST 200 transaction [Stamp + tip 0.01 SOL / funded mainnet acct]
+PASS    fee payer = account
+PASS    unsigned (user signs in wallet)
+PASS    has recent blockhash  AUvhAhQAwN8ifHVbUZjVRdY4Zu8RUs7xdnKE3HC4132x
+PASS    instructions = [ComputeBudget, System.transfer, Memo]
+PASS    transfer carries the date reference key  BvLD35KLVigP8sveosmLfUBt2ow8L6L4SNVa2wvMGnH
+PASS    memo = recap date + SHA-256 of served recap.json  solana-daily-recap|v1|2026-12-03|sha256=c2db0960808e4e34faa326b9ebfcffe002fd48a5fcde3fb664bff9a286f15a31
+        tip lamports 10000000 -> CR1xGwCXUue8dt4UVGZuR8B29nK2TyRbijFk4oJAKxBJ
+        simulate: err=null units=52037
+          Program ComputeBudget111111111111111111111111111111 invoke [1]
+          Program ComputeBudget111111111111111111111111111111 success
+          Program 11111111111111111111111111111111 invoke [1]
+          Program 11111111111111111111111111111111 success
+          Program MemoSq4gqABAXKb96qnH8TysNcWxMyWCqXgDLGmfcHr invoke [1]
+          Program log: Signed by 5tzFkiKscXHK5ZXCGbXZxdw7gTjjD1mBwuoFbhUvuAi9
+          Program log: Memo (len 104): "solana-daily-recap|v1|2026-12-03|sha256=c2db0960808e4e34faa326b9ebfcffe002fd48a5fcde3fb664bff9a286f15a31"
+          Program MemoSq4gqABAXKb96qnH8TysNcWxMyWCqXgDLGmfcHr consumed 51737 of 79700 compute units
+          Program MemoSq4gqABAXKb96qnH8TysNcWxMyWCqXgDLGmfcHr success
+PASS    simulation succeeds and memo program logs the stamp
+PASS    /api/stamps decodes the tx and the hash matches the published recap
+PASS  POST 200 transaction [Stamp + tip 0.01 SOL / random acct]
+PASS    fee payer = account
+PASS    unsigned (user signs in wallet)
+PASS    has recent blockhash  2mEw2iYZ3NewDhos98sB6k7KXPFgeWy5xqKtAstj4qex
+PASS    instructions = [ComputeBudget, System.transfer, Memo]
+PASS    transfer carries the date reference key  BvLD35KLVigP8sveosmLfUBt2ow8L6L4SNVa2wvMGnH
+PASS    memo = recap date + SHA-256 of served recap.json  solana-daily-recap|v1|2026-12-03|sha256=c2db0960808e4e34faa326b9ebfcffe002fd48a5fcde3fb664bff9a286f15a31
+        tip lamports 10000000 -> CR1xGwCXUue8dt4UVGZuR8B29nK2TyRbijFk4oJAKxBJ
+        simulate: err="AccountNotFound" units=0
+PASS    random unfunded acct: fails only for missing fee funds  "AccountNotFound"
+PASS  POST 200 transaction [Stamp + tip 0.05 SOL / funded mainnet acct]
+PASS    fee payer = account
+PASS    unsigned (user signs in wallet)
+PASS    has recent blockhash  335iNpiTHjeocsyDcsivnPdkCyuXBVu1e2d7sPviqQ3R
+PASS    instructions = [ComputeBudget, System.transfer, Memo]
+PASS    transfer carries the date reference key  BvLD35KLVigP8sveosmLfUBt2ow8L6L4SNVa2wvMGnH
+PASS    memo = recap date + SHA-256 of served recap.json  solana-daily-recap|v1|2026-12-03|sha256=c2db0960808e4e34faa326b9ebfcffe002fd48a5fcde3fb664bff9a286f15a31
+        tip lamports 50000000 -> CR1xGwCXUue8dt4UVGZuR8B29nK2TyRbijFk4oJAKxBJ
+        simulate: err=null units=52037
+          Program ComputeBudget111111111111111111111111111111 invoke [1]
+          Program ComputeBudget111111111111111111111111111111 success
+          Program 11111111111111111111111111111111 invoke [1]
+          Program 11111111111111111111111111111111 success
+          Program MemoSq4gqABAXKb96qnH8TysNcWxMyWCqXgDLGmfcHr invoke [1]
+          Program log: Signed by 5tzFkiKscXHK5ZXCGbXZxdw7gTjjD1mBwuoFbhUvuAi9
+          Program log: Memo (len 104): "solana-daily-recap|v1|2026-12-03|sha256=c2db0960808e4e34faa326b9ebfcffe002fd48a5fcde3fb664bff9a286f15a31"
+          Program MemoSq4gqABAXKb96qnH8TysNcWxMyWCqXgDLGmfcHr consumed 51737 of 79700 compute units
+          Program MemoSq4gqABAXKb96qnH8TysNcWxMyWCqXgDLGmfcHr success
+PASS    simulation succeeds and memo program logs the stamp
+PASS    /api/stamps decodes the tx and the hash matches the published recap
+PASS  POST 200 transaction [Stamp + tip 0.05 SOL / random acct]
+PASS    fee payer = account
+PASS    unsigned (user signs in wallet)
+PASS    has recent blockhash  44RA3pzR93VaD6CfVFYvz3K1eLAYKqt52v5btLSpTvQU
+PASS    instructions = [ComputeBudget, System.transfer, Memo]
+PASS    transfer carries the date reference key  BvLD35KLVigP8sveosmLfUBt2ow8L6L4SNVa2wvMGnH
+PASS    memo = recap date + SHA-256 of served recap.json  solana-daily-recap|v1|2026-12-03|sha256=c2db0960808e4e34faa326b9ebfcffe002fd48a5fcde3fb664bff9a286f15a31
+        tip lamports 50000000 -> CR1xGwCXUue8dt4UVGZuR8B29nK2TyRbijFk4oJAKxBJ
+        simulate: err="AccountNotFound" units=0
+PASS    random unfunded acct: fails only for missing fee funds  "AccountNotFound"
+PASS  POST 200 transaction [Stamp + tip / funded mainnet acct]
+PASS    fee payer = account
+PASS    unsigned (user signs in wallet)
+PASS    has recent blockhash  FFLAt1RRvLm1NSEETpWJL828MHNNvCechErco8HsY2Xc
+PASS    instructions = [ComputeBudget, System.transfer, Memo]
+PASS    transfer carries the date reference key  BvLD35KLVigP8sveosmLfUBt2ow8L6L4SNVa2wvMGnH
+PASS    memo = recap date + SHA-256 of served recap.json  solana-daily-recap|v1|2026-12-03|sha256=c2db0960808e4e34faa326b9ebfcffe002fd48a5fcde3fb664bff9a286f15a31
+        tip lamports 20000000 -> CR1xGwCXUue8dt4UVGZuR8B29nK2TyRbijFk4oJAKxBJ
+        simulate: err=null units=52037
+          Program ComputeBudget111111111111111111111111111111 invoke [1]
+          Program ComputeBudget111111111111111111111111111111 success
+          Program 11111111111111111111111111111111 invoke [1]
+          Program 11111111111111111111111111111111 success
+          Program MemoSq4gqABAXKb96qnH8TysNcWxMyWCqXgDLGmfcHr invoke [1]
+          Program log: Signed by 5tzFkiKscXHK5ZXCGbXZxdw7gTjjD1mBwuoFbhUvuAi9
+          Program log: Memo (len 104): "solana-daily-recap|v1|2026-12-03|sha256=c2db0960808e4e34faa326b9ebfcffe002fd48a5fcde3fb664bff9a286f15a31"
+          Program MemoSq4gqABAXKb96qnH8TysNcWxMyWCqXgDLGmfcHr consumed 51737 of 79700 compute units
+          Program MemoSq4gqABAXKb96qnH8TysNcWxMyWCqXgDLGmfcHr success
+PASS    simulation succeeds and memo program logs the stamp
+PASS    /api/stamps decodes the tx and the hash matches the published recap
+PASS  POST 200 transaction [Stamp + tip / random acct]
+PASS    fee payer = account
+PASS    unsigned (user signs in wallet)
+PASS    has recent blockhash  ADjmPiohbimTuYRjGm7HkUH428JubQ5tnBimHPxrBdTQ
+PASS    instructions = [ComputeBudget, System.transfer, Memo]
+PASS    transfer carries the date reference key  BvLD35KLVigP8sveosmLfUBt2ow8L6L4SNVa2wvMGnH
+PASS    memo = recap date + SHA-256 of served recap.json  solana-daily-recap|v1|2026-12-03|sha256=c2db0960808e4e34faa326b9ebfcffe002fd48a5fcde3fb664bff9a286f15a31
+        tip lamports 20000000 -> CR1xGwCXUue8dt4UVGZuR8B29nK2TyRbijFk4oJAKxBJ
+        simulate: err="AccountNotFound" units=0
+PASS    random unfunded acct: fails only for missing fee funds  "AccountNotFound"
+PASS  /api/stamps?date lookup works (0 stamps found)  BvLD35KLVigP8sveosmLfUBt2ow8L6L4SNVa2wvMGnH
+
+=== cluster devnet ===
+PASS  GET 200
+PASS  X-Action-Version header  2.4
+PASS  X-Blockchain-Ids header  solana:EtWTRABZaYq6iMfeYKouRu166VU2xqa1
+PASS  GET CORS *
+PASS  GET has type/title/description/label
+PASS  icon is an absolute PNG URL  http://localhost:8787/data/2026-12-03/card.png
+PASS  icon resolves to image/png
+PASS  links.actions has 4 actions  Stamp it | Stamp + tip 0.01 SOL | Stamp + tip 0.05 SOL | Stamp + tip
+PASS  every linked action is a transaction with a relative href
+PASS  POST 200 transaction [Stamp it / random acct]
+PASS    fee payer = account
+PASS    unsigned (user signs in wallet)
+PASS    has recent blockhash  72UKfxR2bGRkrso6kjNVTBzaija3cm8xQS9fH1X4tnPS
+PASS    instructions = [ComputeBudget, System.transfer, Memo]
+PASS    transfer carries the date reference key  BvLD35KLVigP8sveosmLfUBt2ow8L6L4SNVa2wvMGnH
+PASS    memo = recap date + SHA-256 of served recap.json  solana-daily-recap|v1|2026-12-03|sha256=c2db0960808e4e34faa326b9ebfcffe002fd48a5fcde3fb664bff9a286f15a31
+        tip lamports 0 -> ASqGs6vJtKmWBMpGNCacHjgFauVYf2yD9mAgkWR5TYEC
+        simulate: err="InvalidAccountForFee" units=0
+PASS    random unfunded acct: fails only for missing fee funds  "InvalidAccountForFee"
+PASS    /api/stamps decodes the tx and the hash matches the published recap
+PASS  POST 200 transaction [Stamp + tip 0.01 SOL / random acct]
+PASS    fee payer = account
+PASS    unsigned (user signs in wallet)
+PASS    has recent blockhash  2dFgf63vqTbCAAY9hPiAK8iR5wS7AwXyDBa8iBEAqFa7
+PASS    instructions = [ComputeBudget, System.transfer, Memo]
+PASS    transfer carries the date reference key  BvLD35KLVigP8sveosmLfUBt2ow8L6L4SNVa2wvMGnH
+PASS    memo = recap date + SHA-256 of served recap.json  solana-daily-recap|v1|2026-12-03|sha256=c2db0960808e4e34faa326b9ebfcffe002fd48a5fcde3fb664bff9a286f15a31
+        tip lamports 10000000 -> CR1xGwCXUue8dt4UVGZuR8B29nK2TyRbijFk4oJAKxBJ
+        simulate: err="InvalidAccountForFee" units=0
+PASS    random unfunded acct: fails only for missing fee funds  "InvalidAccountForFee"
+PASS    /api/stamps decodes the tx and the hash matches the published recap
+PASS  POST 200 transaction [Stamp + tip 0.05 SOL / random acct]
+PASS    fee payer = account
+PASS    unsigned (user signs in wallet)
+PASS    has recent blockhash  E1Mz8N1ZmpweEqH5P8E6zDdEHH9YWfyw9hPEoxGDbi5c
+PASS    instructions = [ComputeBudget, System.transfer, Memo]
+PASS    transfer carries the date reference key  BvLD35KLVigP8sveosmLfUBt2ow8L6L4SNVa2wvMGnH
+PASS    memo = recap date + SHA-256 of served recap.json  solana-daily-recap|v1|2026-12-03|sha256=c2db0960808e4e34faa326b9ebfcffe002fd48a5fcde3fb664bff9a286f15a31
+        tip lamports 50000000 -> CR1xGwCXUue8dt4UVGZuR8B29nK2TyRbijFk4oJAKxBJ
+        simulate: err="InvalidAccountForFee" units=0
+PASS    random unfunded acct: fails only for missing fee funds  "InvalidAccountForFee"
+PASS    /api/stamps decodes the tx and the hash matches the published recap
+PASS  POST 200 transaction [Stamp + tip / random acct]
+PASS    fee payer = account
+PASS    unsigned (user signs in wallet)
+PASS    has recent blockhash  Bpth7gikzeJpDgxKTCMTvHivZrmGxj7HE1q5GbXteY4a
+PASS    instructions = [ComputeBudget, System.transfer, Memo]
+PASS    transfer carries the date reference key  BvLD35KLVigP8sveosmLfUBt2ow8L6L4SNVa2wvMGnH
+PASS    memo = recap date + SHA-256 of served recap.json  solana-daily-recap|v1|2026-12-03|sha256=c2db0960808e4e34faa326b9ebfcffe002fd48a5fcde3fb664bff9a286f15a31
+        tip lamports 20000000 -> CR1xGwCXUue8dt4UVGZuR8B29nK2TyRbijFk4oJAKxBJ
+        simulate: err="InvalidAccountForFee" units=0
+PASS    random unfunded acct: fails only for missing fee funds  "InvalidAccountForFee"
+PASS    /api/stamps decodes the tx and the hash matches the published recap
+PASS  /api/stamps?date lookup works (0 stamps found)  BvLD35KLVigP8sveosmLfUBt2ow8L6L4SNVa2wvMGnH
+PASS  POST bad account -> 400 with message
+PASS  POST tip above max -> 400
+PASS  GET unknown date -> 404
+
+130 passed, 0 failed

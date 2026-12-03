@@ -64,3 +64,10 @@ footer{text-align:center;color:var(--muted);font-size:13px;padding:10px 0 40px}
 .stat .v.small{font-size:14px;font-weight:600;line-height:1.5}
 .sticky{position:sticky;top:84px;align-self:start}
 .chart svg{min-height:300px}
+.wform.col{flex-direction:column;margin-top:0}.wform .row{display:flex;gap:10px}.wform .row input{flex:1}
+.blink{display:grid;grid-template-columns:150px 1fr;gap:16px;align-items:center;margin-top:14px;background:var(--card2);border-radius:14px;padding:12px}
+.blink img{width:150px;height:150px;border-radius:10px;border:1px solid var(--line)}.blink p{margin:6px 0;word-break:break-all}
+.vres{background:var(--card2);border-radius:12px;padding:12px 14px;margin-top:10px;font-size:13.5px}
+.vres .ok{color:var(--green);font-weight:700}.vres .no{color:var(--red);font-weight:700}
+.vres code{font-family:"JetBrains Mono",ui-monospace,monospace;font-size:12px;word-break:break-all;color:#c6cbdb}
+.vgrid{gap:24px}

@@ -81,6 +81,33 @@
       <div id="wout"></div>
     </section>
 
+    <section class="card verify" id="verify">
+      <div class="card-h"><h2>Onchain proof</h2><span class="pill green">Solana Action · Blink</span></div>
+      <p class="muted">Anyone can stamp this recap on Solana: a Memo transaction records the date and the SHA-256 of the published <span class="mono">recap.json</span> (optionally with a SOL tip to the creator). Later, anyone can check that the numbers on this page still hash to what was stamped.</p>
+      <div class="grid two vgrid">
+        <div>
+          <div class="stat"><div class="l">SHA-256 of this recap.json (computed in your browser)</div><div class="v small mono" id="vhash">…</div></div>
+          <div class="blink">
+            <img id="vcard" alt="Blink card" />
+            <div>
+              <b>Share as a Blink</b>
+              <p class="muted small">Action URL <span class="mono" id="vaction"></span></p>
+              <p class="small"><a id="vdial" target="_blank" rel="noopener">Open in dial.to</a> · <a id="vjson" target="_blank" rel="noopener">Action JSON</a> · <a href="actions.json" target="_blank">actions.json</a></p>
+            </div>
+          </div>
+        </div>
+        <div>
+          <form id="vform" class="wform col">
+            <div class="row"><select id="vcluster"><option value="mainnet-beta">mainnet</option><option value="devnet">devnet</option></select>
+              <button type="button" id="vfind" class="ghost">Find stamps for this day</button></div>
+            <div class="row"><input id="vsig" placeholder="Transaction signature" autocomplete="off" spellcheck="false" /><button type="submit">Check</button></div>
+            <div class="row"><input id="vprev" placeholder="Wallet address to preview the stamp tx (nothing is signed)" autocomplete="off" spellcheck="false" /><button type="button" id="vpreview" class="ghost">Preview tx</button></div>
+          </form>
+          <div id="vout"></div>
+        </div>
+      </div>
+    </section>
+
     <section class="grid two">
       <article class="card">
         <div class="card-h"><h2>X thread draft</h2><button class="ghost sm" id="copyall">Copy all</button></div>

@@ -1,0 +1,12 @@
+# secrets
+.env
+.env.*
+!.env.example
+# local caches and raw API dumps (raw responses stay local; see README)
+.cache/
+raw/
+__pycache__/
+*.pyc
+node_modules/
+.vercel/
+.venv/

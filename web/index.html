@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Solana Daily Recap · CoinGecko-powered</title>
+  <meta name="description" content="A daily, plain-English recap of the Solana market: movers, breadth, trending pools, an X thread and a 60s video. Personalised for your wallet." />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='8' fill='%2314F195'/></svg>" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="top">
+    <div class="brand"><span class="dot"></span><b>Solana Daily Recap</b></div>
+    <div class="controls">
+      <label for="day" class="muted">Archive</label>
+      <select id="day"></select>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div>
+        <p class="eyebrow" id="asof">Loading…</p>
+        <h1 id="headline">Today on Solana</h1>
+        <p class="lede" id="lede"></p>
+      </div>
+      <div class="kpis" id="kpis"></div>
+      <p class="attr">Data provided by <a href="https://www.coingecko.com/en/api?utm_source=solana-daily-recap&utm_medium=referral" target="_blank" rel="noopener">CoinGecko</a></p>
+    </section>
+
+    <section class="grid two">
+      <article class="card">
+        <div class="card-h"><h2>SOL, last 24h</h2><span class="muted" id="range"></span></div>
+        <div id="solchart" class="chart"></div>
+        <p class="attr">Price data provided by <a href="https://www.coingecko.com/en/api?utm_source=solana-daily-recap&utm_medium=referral" target="_blank" rel="noopener">CoinGecko</a></p>
+      </article>
+      <article class="card">
+        <div class="card-h"><h2>What it means</h2><span class="pill">rule based, from the data</span></div>
+        <ul class="insights" id="insights"></ul>
+      </article>
+    </section>
+
+    <section class="grid two">
+      <article class="card">
+        <div class="card-h"><h2>Top gainers</h2><span class="muted">24h</span></div>
+        <div id="gainers" class="bars"></div>
+      </article>
+      <article class="card">
+        <div class="card-h"><h2>Biggest losers</h2><span class="muted">24h</span></div>
+        <div id="losers" class="bars"></div>
+      </article>
+      <p class="attr span2"><span id="universe"></span> Data provided by <a href="https://www.coingecko.com/en/api?utm_source=solana-daily-recap&utm_medium=referral" target="_blank" rel="noopener">CoinGecko</a></p>
+    </section>
+
+    <section class="card">
+      <div class="card-h"><h2>Breadth</h2><span class="muted" id="breadth-sub"></span></div>
+      <div id="breadth" class="breadth"></div>
+    </section>
+
+    <section class="grid two">
+      <article class="card">
+        <div class="card-h"><h2>Trending Solana pools</h2><span class="muted" id="tp-sub"></span></div>
+        <table class="tbl" id="pools"></table>
+        <p class="attr">On-chain data provided by <a href="https://www.geckoterminal.com/solana/pools?utm_source=solana-daily-recap&utm_medium=referral" target="_blank" rel="noopener">GeckoTerminal</a></p>
+      </article>
+      <article class="card">
+        <div class="card-h"><h2>New pools</h2><span class="muted" id="np-sub"></span></div>
+        <div id="newpools"></div>
+        <p class="attr">On-chain data provided by <a href="https://www.geckoterminal.com/solana/pools?utm_source=solana-daily-recap&utm_medium=referral" target="_blank" rel="noopener">GeckoTerminal</a></p>
+      </article>
+    </section>
+
+    <section class="card wallet" id="wallet">
+      <div class="card-h"><h2>Your wallet recap</h2><span class="pill green">Solana</span></div>
+      <p class="muted">Paste any Solana address or connect a wallet. Balances are read from Solana mainnet (read-only, nothing to sign), then priced with today's CoinGecko data.</p>
+      <form id="wform" class="wform">
+        <input id="waddr" placeholder="Solana wallet address" autocomplete="off" spellcheck="false" />
+        <button type="submit">Build my recap</button>
+        <button type="button" id="connect" class="ghost">Connect wallet</button>
+      </form>
+      <div id="wout"></div>
+    </section>
+
+    <section class="grid two">
+      <article class="card">
+        <div class="card-h"><h2>X thread draft</h2><button class="ghost sm" id="copyall">Copy all</button></div>
+        <ol class="thread" id="thread"></ol>
+      </article>
+      <article class="card sticky">
+        <div class="card-h"><h2>60 second recap video</h2><a class="ghost sm btn" id="vdl" download>Download</a></div>
+        <video id="video" controls preload="metadata" playsinline></video>
+        <p class="attr">Data provided by <a href="https://www.coingecko.com/en/api?utm_source=solana-daily-recap&utm_medium=referral" target="_blank" rel="noopener">CoinGecko</a> · On-chain data provided by <a href="https://www.geckoterminal.com/?utm_source=solana-daily-recap&utm_medium=referral" target="_blank" rel="noopener">GeckoTerminal</a></p>
+        <p class="muted small" id="novideo" hidden>No video rendered for this day.</p>
+      </article>
+    </section>
+
+    <section class="card sources">
+      <div class="card-h"><h2>Sources</h2><span class="muted" id="plan"></span></div>
+      <ul id="sources" class="small mono"></ul>
+    </section>
+  </main>
+
+  <footer>
+    <p>Data provided by <a href="https://www.coingecko.com/en/api?utm_source=solana-daily-recap&utm_medium=referral" target="_blank" rel="noopener">CoinGecko</a> · On-chain data provided by <a href="https://www.geckoterminal.com/?utm_source=solana-daily-recap&utm_medium=referral" target="_blank" rel="noopener">GeckoTerminal</a> · Not financial advice</p>
+  </footer>
+  <script type="module" src="app.js"></script>
+</body>
+</html>

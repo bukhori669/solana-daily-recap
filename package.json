@@ -1,0 +1,17 @@
+{
+  "name": "solana-daily-recap",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Daily Solana market recap (X thread + 60s video + dashboard + wallet recap) powered by the CoinGecko API",
+  "scripts": {
+    "dev": "node scripts/dev-server.mjs 8787",
+    "generate": "python3 -m recap generate",
+    "verify": "python3 -m recap verify",
+    "screenshots": "node scripts/screenshots.mjs"
+  },
+  "engines": { "node": ">=18" },
+  "devDependencies": {
+    "playwright-core": "^1.49.0"
+  }
+}

@@ -1,0 +1,11 @@
+# Only the static dashboard (web/) and api/ functions are deployed.
+recap/
+scripts/
+docs/
+assets/
+.github/
+raw/
+.cache/
+requirements.txt
+README.md
+LICENSE

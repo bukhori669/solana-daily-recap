@@ -4,7 +4,6 @@
 //   OPTIONS                                        -> CORS preflight
 // Spec: https://solana.com/docs/advanced/actions
 import { PublicKey } from "@solana/web3.js";
-import { createPostResponse } from "@solana/actions";
 import { MAX_TIP_SOL, actionHeaders, baseUrl, buildStampTransaction, cluster, latestDate, loadRecap, queryOf,
   readJsonBody, send, tipAddress } from "../_stamp.js";
 
@@ -64,10 +63,10 @@ export default async function handler(req, res) {
     }
     if (tipSol > 0 && !tipAddress()) tipSol = 0;
     const { tx, lamports } = await buildStampTransaction({ account, date, sha256: r.sha256, tipSol, c });
-    const payload = await createPostResponse({
-      fields: {
+    // Same shape @solana/actions' createPostResponse returns for a VersionedTransaction.
+    const payload = {
         type: "transaction",
-        transaction: tx,
+        transaction: Buffer.from(tx.serialize()).toString("base64"),
         message: `Stamps recap ${date} (sha256 ${r.sha256.slice(0, 12)}…) on Solana` +
           (lamports ? ` and tips ${lamports / 1e9} SOL. Thank you!` : "."),
         links: {
@@ -82,8 +81,7 @@ export default async function handler(req, res) {
             },
           },
         },
-      },
-    });
+    };
     return send(res, 200, headers, payload);
   } catch (err) {
     return send(res, err.status || 500, headers, { message: String(err.message || err) });

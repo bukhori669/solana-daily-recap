@@ -80,7 +80,7 @@ Rate limits: there is a file cache (`.cache/cg`, TTL 5 to 10 minutes, 24h for `/
 * Public RPCs answer `403` to `getTokenAccountsByOwner` from browser origins, so the static site calls a small serverless function. Set `SOLANA_RPC_URL` to a private RPC for production.
 
 ### 2. "Stamp today's recap" Solana Action / Blink
-A [Solana Action](https://solana.com/docs/advanced/actions) at `/api/actions/stamp`, built with `@solana/actions` and `@solana/web3.js`. It makes each day's recap provable and shareable as a Blink on X.
+A [Solana Action](https://solana.com/docs/advanced/actions) at `/api/actions/stamp`, built with `@solana/web3.js` (the few Actions helpers it needs, CORS headers and blockchain IDs, are inlined so the serverless function stays light; `@solana/actions` is used by the local dev server). It makes each day's recap provable and shareable as a Blink on X.
 
 | Request | Response |
 |---|---|
@@ -159,8 +159,8 @@ scripts/          dev server, screenshot script
 
 ## Deploy (free)
 
-* **Vercel** (recommended, since it runs `/api` for the wallet recap and the Action): import the repo. `vercel.json` serves `web/` and the functions in `api/`. Set `CG_API_KEY`, `CG_API_KEY_TYPE`, `SOLANA_RPC_URL`, `SOLANA_CLUSTER`, `RECAP_TIP_ADDRESS` and `PUBLIC_BASE_URL` as environment variables.
-* **Blink on X**: X only unfurls Blinks for Actions that are in Dialect's registry. After deploying, submit `https://<your-domain>/api/actions/stamp` at the Dialect Actions registry (dial.to) and wait for approval. Until then the dial.to link still works as a normal link. Optionally set `ACTION_IDENTITY_SECRET` (a Dialect action identity keypair) to have `@solana/actions` add an identity memo for attribution.
+* **Vercel** (recommended, since it runs `/api` for the wallet recap and the Action): import the repo. `vercel.json` serves `web/` and the functions in `api/`. Live demo: https://solana-daily-recap.vercel.app (Blink preview: [dial.to](https://dial.to/?action=solana-action%3Ahttps%3A%2F%2Fsolana-daily-recap.vercel.app%2Fapi%2Factions%2Fstamp)). Set `CG_API_KEY`, `CG_API_KEY_TYPE`, `SOLANA_RPC_URL`, `SOLANA_CLUSTER`, `RECAP_TIP_ADDRESS` and `PUBLIC_BASE_URL` as environment variables.
+* **Blink on X**: X only unfurls Blinks for Actions that are in Dialect's registry. After deploying, submit `https://<your-domain>/api/actions/stamp` at the Dialect Actions registry (dial.to) and wait for approval. Until then the dial.to link still works as a normal link.
 * **GitHub Pages**: also works for the dashboard, thread and video, but there is no `/api`, so the wallet recap needs a host with functions.
 * **Daily refresh**: `.github/workflows/daily-recap.yml` runs at 00:15 UTC. It generates, verifies and commits `web/data/<date>/`. Add `CG_API_KEY` as a repo secret.
 

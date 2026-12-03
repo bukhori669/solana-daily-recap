@@ -12,7 +12,6 @@ import { join, resolve } from "node:path";
 import { fileURLToPath } from "node:url";
 import { ComputeBudgetProgram, Connection, LAMPORTS_PER_SOL, PublicKey, SystemProgram, TransactionInstruction,
   TransactionMessage, VersionedTransaction, clusterApiUrl } from "@solana/web3.js";
-import { BLOCKCHAIN_IDS, createActionHeaders } from "@solana/actions";
 
 export const MEMO_PROGRAM_ID = new PublicKey("MemoSq4gqABAXKb96qnH8TysNcWxMyWCqXgDLGmfcHr");
 export const MEMO_PREFIX = "solana-daily-recap|v1|";
@@ -27,8 +26,22 @@ export function rpcUrl(c) {
   if (c === "devnet") return process.env.DEVNET_RPC_URL || clusterApiUrl("devnet");
   return process.env.ACTIONS_RPC_URL || process.env.SOLANA_RPC_URL || clusterApiUrl("mainnet-beta");
 }
+// Same values @solana/actions exports as ACTIONS_CORS_HEADERS / BLOCKCHAIN_IDS. They are inlined here so the
+// serverless functions do not depend on that package's mixed ESM/CJS layout (it failed to load on Vercel).
+export const BLOCKCHAIN_IDS = {
+  mainnet: "solana:5eykt4UsFv8P8NJdTREpY1vzqKqZKvdp",
+  devnet: "solana:EtWTRABZaYq6iMfeYKouRu166VU2xqa1",
+};
+export const ACTIONS_CORS_HEADERS = {
+  "Access-Control-Allow-Origin": "*",
+  "Access-Control-Allow-Methods": "GET,POST,PUT,OPTIONS",
+  "Access-Control-Allow-Headers": "Content-Type, Authorization, Content-Encoding, Accept-Encoding, X-Accept-Action-Version, X-Accept-Blockchain-Ids",
+  "Access-Control-Expose-Headers": "X-Action-Version, X-Blockchain-Ids",
+  "Content-Type": "application/json",
+};
 export function actionHeaders(c) {
-  return createActionHeaders({ chainId: c === "devnet" ? "devnet" : "mainnet", actionVersion: ACTION_VERSION });
+  return { ...ACTIONS_CORS_HEADERS, "X-Blockchain-Ids": c === "devnet" ? BLOCKCHAIN_IDS.devnet : BLOCKCHAIN_IDS.mainnet,
+    "X-Action-Version": ACTION_VERSION };
 }
 export const chainIdOf = (c) => (c === "devnet" ? BLOCKCHAIN_IDS.devnet : BLOCKCHAIN_IDS.mainnet);
 

@@ -1,6 +1,15 @@
 {
  "days": [
   {
+   "sha256": "c768ec1d710d90157b71de415d3c7499285dbf15f30c8d52aafca42701853cab",
+   "verified": true,
+   "date": "2026-12-09",
+   "generated_at": "2026-12-09T11:21:04+00:00",
+   "sol_price": 60.48,
+   "sol_change_24h": 0.32925,
+   "has_video": true
+  },
+  {
    "sha256": "059c9e2e386fd000d964229522304a54a4115c3e2452f7ae3b2f0e3f938ace44",
    "verified": true,
    "date": "2026-12-08",

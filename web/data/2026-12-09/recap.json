@@ -1,0 +1,3062 @@
+{
+ "date": "2026-12-09",
+ "generated_at": "2026-12-09T11:21:04+00:00",
+ "api_plan": "public (keyless)",
+ "llm": "off",
+ "attribution": {
+  "text": "Data provided by CoinGecko",
+  "url": "https://www.coingecko.com/en/api?utm_source=solana-daily-recap&utm_medium=referral",
+  "onchain_text": "On-chain data provided by GeckoTerminal",
+  "onchain_url": "https://www.geckoterminal.com/solana/pools?utm_source=solana-daily-recap&utm_medium=referral"
+ },
+ "sources": {
+  "global": {
+   "endpoint": "/global",
+   "fetched_at": "2026-12-09T11:21:04+00:00"
+  },
+  "markets": {
+   "endpoint": "/coins/markets?vs_currency=usd&category=solana-ecosystem&order=market_cap_desc&per_page=250&page=1&sparkline=false&price_change_percentage=24h,7d",
+   "fetched_at": "2026-12-09T11:21:11+00:00"
+  },
+  "sol_ohlc": {
+   "endpoint": "/coins/solana/ohlc?vs_currency=usd&days=1",
+   "fetched_at": "2026-12-09T11:21:17+00:00"
+  },
+  "trending_pools": {
+   "endpoint": "/onchain/networks/solana/trending_pools",
+   "fetched_at": "2026-12-09T11:21:24+00:00"
+  },
+  "new_pools": {
+   "endpoint": "/onchain/networks/solana/new_pools",
+   "fetched_at": "2026-12-09T11:21:30+00:00"
+  },
+  "coins_list": {
+   "endpoint": "/coins/list?include_platform=true",
+   "fetched_at": "2026-12-09T11:22:37+00:00"
+  }
+ },
+ "sol": {
+  "price": 60.48,
+  "change_24h": 0.32925,
+  "change_7d": -16.289,
+  "volume_24h": 2800486847,
+  "market_cap": 35921346884,
+  "market_cap_rank": 7,
+  "ohlc": [
+   [
+    1796729400000,
+    59.99,
+    60.45,
+    59.99,
+    60.45
+   ],
+   [
+    1796731200000,
+    60.45,
+    60.49,
+    60.17,
+    60.31
+   ],
+   [
+    1796733000000,
+    60.29,
+    60.55,
+    60.13,
+    60.33
+   ],
+   [
+    1796734800000,
+    60.31,
+    60.42,
+    59.87,
+    59.91
+   ],
+   [
+    1796736600000,
+    59.9,
+    60.11,
+    59.73,
+    59.91
+   ],
+   [
+    1796738400000,
+    59.92,
+    60.1,
+    59.75,
+    59.84
+   ],
+   [
+    1796740200000,
+    59.83,
+    59.9,
+    59.67,
+    59.86
+   ],
+   [
+    1796742000000,
+    59.86,
+    60.04,
+    58.97,
+    58.97
+   ],
+   [
+    1796743800000,
+    58.96,
+    59.17,
+    58.7,
+    58.76
+   ],
+   [
+    1796745600000,
+    58.76,
+    59.1,
+    58.69,
+    58.79
+   ],
+   [
+    1796747400000,
+    58.76,
+    59.02,
+    58.63,
+    58.98
+   ],
+   [
+    1796749200000,
+    58.97,
+    59.15,
+    58.85,
+    58.88
+   ],
+   [
+    1796751000000,
+    58.88,
+    59.47,
+    58.88,
+    59.47
+   ],
+   [
+    1796752800000,
+    59.45,
+    60.09,
+    59.4,
+    60.07
+   ],
+   [
+    1796754600000,
+    60.07,
+    60.93,
+    60.07,
+    60.8
+   ],
+   [
+    1796756400000,
+    60.78,
+    61.09,
+    60.64,
+    60.69
+   ],
+   [
+    1796758200000,
+    60.69,
+    60.76,
+    60.18,
+    60.19
+   ],
+   [
+    1796760000000,
+    60.2,
+    60.37,
+    60.02,
+    60.02
+   ],
+   [
+    1796761800000,
+    60.02,
+    60.24,
+    59.96,
+    59.99
+   ],
+   [
+    1796763600000,
+    59.99,
+    60.03,
+    59.89,
+    59.89
+   ],
+   [
+    1796765400000,
+    59.89,
+    60.03,
+    59.85,
+    59.95
+   ],
+   [
+    1796767200000,
+    59.94,
+    60.0,
+    59.75,
+    59.86
+   ],
+   [
+    1796769000000,
+    59.86,
+    59.93,
+    59.69,
+    59.7
+   ],
+   [
+    1796770800000,
+    59.72,
+    60.03,
+    59.71,
+    59.99
+   ],
+   [
+    1796772600000,
+    59.99,
+    60.09,
+    59.8,
+    59.91
+   ],
+   [
+    1796774400000,
+    59.91,
+    60.15,
+    59.66,
+    59.69
+   ],
+   [
+    1796776200000,
+    59.69,
+    59.95,
+    59.65,
+    59.88
+   ],
+   [
+    1796778000000,
+    59.88,
+    60.11,
+    59.81,
+    59.81
+   ],
+   [
+    1796779800000,
+    59.81,
+    59.94,
+    59.76,
+    59.83
+   ],
+   [
+    1796781600000,
+    59.81,
+    60.02,
+    59.72,
+    59.98
+   ],
+   [
+    1796783400000,
+    59.97,
+    60.12,
+    59.57,
+    59.6
+   ],
+   [
+    1796785200000,
+    59.58,
+    59.58,
+    59.07,
+    59.07
+   ],
+   [
+    1796787000000,
+    59.07,
+    59.16,
+    58.91,
+    58.91
+   ],
+   [
+    1796788800000,
+    58.91,
+    59.55,
+    58.91,
+    59.54
+   ],
+   [
+    1796790600000,
+    59.52,
+    59.63,
+    59.41,
+    59.42
+   ],
+   [
+    1796792400000,
+    59.42,
+    59.65,
+    59.4,
+    59.57
+   ],
+   [
+    1796794200000,
+    59.56,
+    59.58,
+    59.35,
+    59.53
+   ],
+   [
+    1796796000000,
+    59.55,
+    59.65,
+    59.41,
+    59.55
+   ],
+   [
+    1796797800000,
+    59.55,
+    59.72,
+    59.51,
+    59.64
+   ],
+   [
+    1796799600000,
+    59.64,
+    59.64,
+    59.36,
+    59.5
+   ],
+   [
+    1796801400000,
+    59.5,
+    60.66,
+    59.49,
+    60.3
+   ],
+   [
+    1796803200000,
+    60.34,
+    60.42,
+    60.22,
+    60.28
+   ],
+   [
+    1796805000000,
+    60.26,
+    60.26,
+    59.94,
+    60.01
+   ],
+   [
+    1796806800000,
+    60.02,
+    60.52,
+    60.02,
+    60.5
+   ],
+   [
+    1796808600000,
+    60.5,
+    60.58,
+    60.13,
+    60.21
+   ],
+   [
+    1796810400000,
+    60.21,
+    60.26,
+    60.05,
+    60.15
+   ],
+   [
+    1796812200000,
+    60.22,
+    60.98,
+    60.22,
+    60.65
+   ],
+   [
+    1796814000000,
+    60.63,
+    60.63,
+    60.42,
+    60.53
+   ]
+  ],
+  "ohlc_high": 61.09,
+  "ohlc_low": 58.63,
+  "ohlc_range_pct": 4.195804195804198,
+  "ohlc_open": 59.99,
+  "ohlc_close": 60.53,
+  "ohlc_from": 1796729400000,
+  "ohlc_to": 1796814000000
+ },
+ "global": {
+  "total_mcap_usd": 1752810545902.4966,
+  "total_volume_usd": 69463101984.53835,
+  "mcap_change_24h": -1.6772554792756678,
+  "btc_dominance": 55.72083210972374,
+  "sol_dominance": 2.049890279863908,
+  "updated_at": 1796814698
+ },
+ "ecosystem": {
+  "listed": 250,
+  "universe_count": 109,
+  "up": 38,
+  "down": 71,
+  "pct_up": 34.862385321100916,
+  "median_change": -0.94737,
+  "volume_sum": 63845067827.38,
+  "mcap_sum": 352800106890,
+  "excluded_count": 66,
+  "min_volume_usd": 1000000.0,
+  "filters": "CoinGecko solana-ecosystem category, top 250 by market cap, 24h volume of at least $1.0M, excluding stablecoins, wrapped BTC and SOL liquid-staking tokens"
+ },
+ "gainers": [
+  {
+   "id": "portal-2",
+   "symbol": "PORTAL",
+   "name": "Portal",
+   "image": "https://coin-images.coingecko.com/coins/images/35436/large/portal.jpeg?1708590254",
+   "price": 0.01783628,
+   "change_24h": 45.95844,
+   "change_7d": 38.3655,
+   "volume_24h": 59089893,
+   "market_cap": 15903924,
+   "market_cap_rank": 810
+  },
+  {
+   "id": "comedian",
+   "symbol": "BAN",
+   "name": "Comedian",
+   "image": "https://coin-images.coingecko.com/coins/images/51100/large/ban.jpg?1730085215",
+   "price": 0.052205,
+   "change_24h": 34.65383,
+   "change_7d": -1.2307,
+   "volume_24h": 10679233,
+   "market_cap": 52148224,
+   "market_cap_rank": 356
+  },
+  {
+   "id": "claudia-2",
+   "symbol": "CLAUDIA",
+   "name": "Claudia",
+   "image": "https://coin-images.coingecko.com/coins/images/102179377/large/claudia.png?1795766808",
+   "price": 0.01543566,
+   "change_24h": 20.40218,
+   "change_7d": -1.5048,
+   "volume_24h": 3902056,
+   "market_cap": 14565364,
+   "market_cap_rank": 849
+  },
+  {
+   "id": "ethena",
+   "symbol": "ENA",
+   "name": "Ethena",
+   "image": "https://coin-images.coingecko.com/coins/images/36530/large/ethena.png?1711701436",
+   "price": 0.102553,
+   "change_24h": 13.39862,
+   "change_7d": -2.5891,
+   "volume_24h": 829361530,
+   "market_cap": 1394503790,
+   "market_cap_rank": 50
+  },
+  {
+   "id": "starpower",
+   "symbol": "STAR",
+   "name": "Starpower",
+   "image": "https://coin-images.coingecko.com/coins/images/102173394/large/starpower.png?1779343117",
+   "price": 0.03533782,
+   "change_24h": 12.02159,
+   "change_7d": 10.473,
+   "volume_24h": 7334654,
+   "market_cap": 14253884,
+   "market_cap_rank": 859
+  }
+ ],
+ "losers": [
+  {
+   "id": "unitas",
+   "symbol": "UP",
+   "name": "Unitas",
+   "image": "https://coin-images.coingecko.com/coins/images/71531/large/Logo_Mark_200.png?1772722048",
+   "price": 0.122315,
+   "change_24h": -25.17475,
+   "change_7d": -49.4028,
+   "volume_24h": 1358965,
+   "market_cap": 35273292,
+   "market_cap_rank": 466
+  },
+  {
+   "id": "starknet",
+   "symbol": "STRK",
+   "name": "Starknet",
+   "image": "https://coin-images.coingecko.com/coins/images/26433/large/starknet.png?1696525507",
+   "price": 0.04266384,
+   "change_24h": -19.98518,
+   "change_7d": 63.7392,
+   "volume_24h": 195129488,
+   "market_cap": 337164265,
+   "market_cap_rank": 107
+  },
+  {
+   "id": "zama",
+   "symbol": "ZAMA",
+   "name": "Zama",
+   "image": "https://coin-images.coingecko.com/coins/images/70921/large/zama.png?1764591992",
+   "price": 0.041934,
+   "change_24h": -8.35783,
+   "change_7d": -21.5383,
+   "volume_24h": 3513834,
+   "market_cap": 102835876,
+   "market_cap_rank": 222
+  },
+  {
+   "id": "dogwifcoin",
+   "symbol": "WIF",
+   "name": "dogwifhat",
+   "image": "https://coin-images.coingecko.com/coins/images/33566/large/dogwifhat.jpg?1702499428",
+   "price": 0.115154,
+   "change_24h": -7.8634,
+   "change_7d": -15.0144,
+   "volume_24h": 26949015,
+   "market_cap": 115189518,
+   "market_cap_rank": 205
+  },
+  {
+   "id": "ai-rig-complex",
+   "symbol": "ARC",
+   "name": "AI Rig Complex",
+   "image": "https://coin-images.coingecko.com/coins/images/52701/large/u312bPNA_400x400.jpg?1734044765",
+   "price": 0.02873939,
+   "change_24h": -7.84455,
+   "change_7d": 8.0595,
+   "volume_24h": 1975882,
+   "market_cap": 28756981,
+   "market_cap_rank": 533
+  }
+ ],
+ "trending": {
+  "count": 20,
+  "volume_h24_sum": 20030370.458029035,
+  "under_72h": 5,
+  "buys_h24": 339320,
+  "sells_h24": 211655,
+  "buy_share": 61.58537138708653,
+  "dex_counts": {
+   "pumpswap": 14,
+   "meteora": 2,
+   "raydium": 2,
+   "raydium-clmm": 1,
+   "orca": 1
+  },
+  "top_by_volume": [
+   {
+    "name": "SPCX / USDC",
+    "address": "FjuBy7jjf9DXj9d3R7cHpvcnoFW2iQxf7F7P3vqx4Jza",
+    "dex": "raydium-clmm",
+    "base_symbol": "SPCX",
+    "price_usd": 131.85236213790046,
+    "price_change_h24": 1.084,
+    "volume_h24": 3950468.78313435,
+    "reserve_usd": 2348379.0343,
+    "fdv_usd": 14084755.2981587,
+    "created_at": "2026-06-12T15:57:12Z",
+    "age_hours": 4315.42,
+    "buys_h24": 21276,
+    "sells_h24": 23940,
+    "url": "https://www.geckoterminal.com/solana/pools/FjuBy7jjf9DXj9d3R7cHpvcnoFW2iQxf7F7P3vqx4Jza"
+   },
+   {
+    "name": "RUMORS / SOL",
+    "address": "FktzPPXejbQLNhbBQdqJyJbhmwMmcykzzMuLBpk5X7Gb",
+    "dex": "pumpswap",
+    "base_symbol": "RUMORS",
+    "price_usd": 4.8892195148648575e-05,
+    "price_change_h24": 95.713,
+    "volume_h24": 2975626.31876093,
+    "reserve_usd": 16308.7159,
+    "fdv_usd": 46466.6320610054,
+    "created_at": "2026-12-08T21:46:55Z",
+    "age_hours": 13.6,
+    "buys_h24": 43395,
+    "sells_h24": 36203,
+    "url": "https://www.geckoterminal.com/solana/pools/FktzPPXejbQLNhbBQdqJyJbhmwMmcykzzMuLBpk5X7Gb"
+   },
+   {
+    "name": "ALM / SOL",
+    "address": "HCJQeigNKtXYAhtaTUnBQVdhePZcJ923xT1yijvhFVad",
+    "dex": "pumpswap",
+    "base_symbol": "ALM",
+    "price_usd": 0.0009593550464345612,
+    "price_change_h24": 941.621,
+    "volume_h24": 2825316.15514622,
+    "reserve_usd": 65632.8956,
+    "fdv_usd": 947022.629953801,
+    "created_at": "2026-12-08T21:33:22Z",
+    "age_hours": 13.82,
+    "buys_h24": 98486,
+    "sells_h24": 28751,
+    "url": "https://www.geckoterminal.com/solana/pools/HCJQeigNKtXYAhtaTUnBQVdhePZcJ923xT1yijvhFVad"
+   },
+   {
+    "name": "BITCAT / SOL",
+    "address": "SwXRqtT7AwkwfVJSrHKcXXbeHY8GX9J89Ciqyb2aSp8",
+    "dex": "pumpswap",
+    "base_symbol": "BITCAT",
+    "price_usd": 0.0002532432925074199,
+    "price_change_h24": -6.906,
+    "volume_h24": 1479600.14818589,
+    "reserve_usd": 35361.1285,
+    "fdv_usd": 254882.362379655,
+    "created_at": "2026-12-08T22:31:30Z",
+    "age_hours": 12.85,
+    "buys_h24": 81017,
+    "sells_h24": 35674,
+    "url": "https://www.geckoterminal.com/solana/pools/SwXRqtT7AwkwfVJSrHKcXXbeHY8GX9J89Ciqyb2aSp8"
+   },
+   {
+    "name": "CLAUDIA / SOL",
+    "address": "Fe7bpDYCs74GqiCUF14HwgUMToPKV1d9mDYVX5BTohFr",
+    "dex": "pumpswap",
+    "base_symbol": "CLAUDIA",
+    "price_usd": 0.01550336979072608,
+    "price_change_h24": 20.615,
+    "volume_h24": 1426830.91581549,
+    "reserve_usd": 580573.9688,
+    "fdv_usd": 14646533.9095366,
+    "created_at": "2026-10-07T01:44:30Z",
+    "age_hours": 1521.64,
+    "buys_h24": 6848,
+    "sells_h24": 6131,
+    "url": "https://www.geckoterminal.com/solana/pools/Fe7bpDYCs74GqiCUF14HwgUMToPKV1d9mDYVX5BTohFr"
+   }
+  ]
+ },
+ "trending_pools": [
+  {
+   "name": "LIANG / SOL",
+   "address": "J7SLUMCEDcFBZiXsJs2LzxNMhsW7Na4ywKEVLqyVhqvi",
+   "dex": "pumpswap",
+   "base_symbol": "LIANG",
+   "price_usd": 0.00020484306254606023,
+   "price_change_h24": -41.273,
+   "volume_h24": 870522.299350242,
+   "reserve_usd": 34035.1957,
+   "fdv_usd": 196540.569328887,
+   "created_at": "2026-12-03T01:07:50Z",
+   "age_hours": 154.25,
+   "buys_h24": 9078,
+   "sells_h24": 8875,
+   "url": "https://www.geckoterminal.com/solana/pools/J7SLUMCEDcFBZiXsJs2LzxNMhsW7Na4ywKEVLqyVhqvi"
+  },
+  {
+   "name": "CLAUDIA / SOL",
+   "address": "Fe7bpDYCs74GqiCUF14HwgUMToPKV1d9mDYVX5BTohFr",
+   "dex": "pumpswap",
+   "base_symbol": "CLAUDIA",
+   "price_usd": 0.01550336979072608,
+   "price_change_h24": 20.615,
+   "volume_h24": 1426830.91581549,
+   "reserve_usd": 580573.9688,
+   "fdv_usd": 14646533.9095366,
+   "created_at": "2026-10-07T01:44:30Z",
+   "age_hours": 1521.64,
+   "buys_h24": 6848,
+   "sells_h24": 6131,
+   "url": "https://www.geckoterminal.com/solana/pools/Fe7bpDYCs74GqiCUF14HwgUMToPKV1d9mDYVX5BTohFr"
+  },
+  {
+   "name": "RUMORS / SOL",
+   "address": "FktzPPXejbQLNhbBQdqJyJbhmwMmcykzzMuLBpk5X7Gb",
+   "dex": "pumpswap",
+   "base_symbol": "RUMORS",
+   "price_usd": 4.8892195148648575e-05,
+   "price_change_h24": 95.713,
+   "volume_h24": 2975626.31876093,
+   "reserve_usd": 16308.7159,
+   "fdv_usd": 46466.6320610054,
+   "created_at": "2026-12-08T21:46:55Z",
+   "age_hours": 13.6,
+   "buys_h24": 43395,
+   "sells_h24": 36203,
+   "url": "https://www.geckoterminal.com/solana/pools/FktzPPXejbQLNhbBQdqJyJbhmwMmcykzzMuLBpk5X7Gb"
+  },
+  {
+   "name": "BITCAT / SOL",
+   "address": "SwXRqtT7AwkwfVJSrHKcXXbeHY8GX9J89Ciqyb2aSp8",
+   "dex": "pumpswap",
+   "base_symbol": "BITCAT",
+   "price_usd": 0.0002532432925074199,
+   "price_change_h24": -6.906,
+   "volume_h24": 1479600.14818589,
+   "reserve_usd": 35361.1285,
+   "fdv_usd": 254882.362379655,
+   "created_at": "2026-12-08T22:31:30Z",
+   "age_hours": 12.85,
+   "buys_h24": 81017,
+   "sells_h24": 35674,
+   "url": "https://www.geckoterminal.com/solana/pools/SwXRqtT7AwkwfVJSrHKcXXbeHY8GX9J89Ciqyb2aSp8"
+  },
+  {
+   "name": "Poppy / SOL",
+   "address": "GR2Fb1RPzX6xqwFEx1TF3hNAuckDhxvG21Vqf2yNz5JL",
+   "dex": "pumpswap",
+   "base_symbol": "Poppy",
+   "price_usd": 6.581591347663478e-05,
+   "price_change_h24": -71.637,
+   "volume_h24": 481638.818688339,
+   "reserve_usd": 19533.1677,
+   "fdv_usd": 63326.666302918,
+   "created_at": "2026-12-07T15:25:48Z",
+   "age_hours": 43.95,
+   "buys_h24": 7523,
+   "sells_h24": 5951,
+   "url": "https://www.geckoterminal.com/solana/pools/GR2Fb1RPzX6xqwFEx1TF3hNAuckDhxvG21Vqf2yNz5JL"
+  },
+  {
+   "name": "QI / SOL",
+   "address": "cb4GFRgEitfu5qtxfRMiqzsaVPwgbD3HEor4cs2jFpn",
+   "dex": "pumpswap",
+   "base_symbol": "QI",
+   "price_usd": 0.0005305094908406676,
+   "price_change_h24": -12.795,
+   "volume_h24": 133106.440626919,
+   "reserve_usd": 81697.6075,
+   "fdv_usd": 504905.048979642,
+   "created_at": "2026-10-09T04:48:07Z",
+   "age_hours": 1470.58,
+   "buys_h24": 1402,
+   "sells_h24": 1371,
+   "url": "https://www.geckoterminal.com/solana/pools/cb4GFRgEitfu5qtxfRMiqzsaVPwgbD3HEor4cs2jFpn"
+  },
+  {
+   "name": "mihao / SOL",
+   "address": "Ho1aSG6WGH1FfXdEHrK2f4Ggt1Hoxo9s5jcLMDqeyeBz",
+   "dex": "pumpswap",
+   "base_symbol": "mihao",
+   "price_usd": 0.0028078520514379307,
+   "price_change_h24": -15.878,
+   "volume_h24": 348280.363225947,
+   "reserve_usd": 204500.4901,
+   "fdv_usd": 2665684.00872347,
+   "created_at": "2026-10-25T16:43:15Z",
+   "age_hours": 1074.66,
+   "buys_h24": 3968,
+   "sells_h24": 2159,
+   "url": "https://www.geckoterminal.com/solana/pools/Ho1aSG6WGH1FfXdEHrK2f4Ggt1Hoxo9s5jcLMDqeyeBz"
+  },
+  {
+   "name": "FUNNY / SOL",
+   "address": "DNbigxWkHfPoV3e2VXgdAFD1vNHu1tkhNB7qBxYAUFgc",
+   "dex": "pumpswap",
+   "base_symbol": "FUNNY",
+   "price_usd": 0.00037014608022438976,
+   "price_change_h24": 11.402,
+   "volume_h24": 42907.8878716451,
+   "reserve_usd": 39768.9327,
+   "fdv_usd": 357127.489563249,
+   "created_at": "2026-12-01T14:40:19Z",
+   "age_hours": 188.71,
+   "buys_h24": 35784,
+   "sells_h24": 34684,
+   "url": "https://www.geckoterminal.com/solana/pools/DNbigxWkHfPoV3e2VXgdAFD1vNHu1tkhNB7qBxYAUFgc"
+  },
+  {
+   "name": "baton / PUMP",
+   "address": "Cb7ZRgPLhji3Th7htXyKEqbXvNjPpeTvckXuWakBUhXu",
+   "dex": "pumpswap",
+   "base_symbol": "baton",
+   "price_usd": 0.0034340740521378805,
+   "price_change_h24": -2.004,
+   "volume_h24": 38526.0547023735,
+   "reserve_usd": 273598.4668,
+   "fdv_usd": 3429564.74815443,
+   "created_at": "2026-09-09T20:32:15Z",
+   "age_hours": 2174.84,
+   "buys_h24": 232,
+   "sells_h24": 121,
+   "url": "https://www.geckoterminal.com/solana/pools/Cb7ZRgPLhji3Th7htXyKEqbXvNjPpeTvckXuWakBUhXu"
+  },
+  {
+   "name": "CATE / SOL",
+   "address": "HMzvsEEmtzHhvZNw9uwbaG85HCTmFnkbhzUx16cy7ca3",
+   "dex": "pumpswap",
+   "base_symbol": "CATE",
+   "price_usd": 0.02087895649989517,
+   "price_change_h24": 10.919,
+   "volume_h24": 542899.169076233,
+   "reserve_usd": 1316773.7328,
+   "fdv_usd": 20128885.2471281,
+   "created_at": "2026-07-26T16:32:43Z",
+   "age_hours": 3258.83,
+   "buys_h24": 2719,
+   "sells_h24": 2109,
+   "url": "https://www.geckoterminal.com/solana/pools/HMzvsEEmtzHhvZNw9uwbaG85HCTmFnkbhzUx16cy7ca3"
+  },
+  {
+   "name": "LAURA / WBTC",
+   "address": "8XaK2NrSqHPvKPEAGb8emmzZn9iRQ2QPcxDcqT8picfW",
+   "dex": "pumpswap",
+   "base_symbol": "LAURA",
+   "price_usd": 0.0002672456960146259,
+   "price_change_h24": -16.292,
+   "volume_h24": 505033.929268657,
+   "reserve_usd": 47019.8211,
+   "fdv_usd": 244968.998410262,
+   "created_at": "2026-12-05T18:30:36Z",
+   "age_hours": 88.87,
+   "buys_h24": 3736,
+   "sells_h24": 2985,
+   "url": "https://www.geckoterminal.com/solana/pools/8XaK2NrSqHPvKPEAGb8emmzZn9iRQ2QPcxDcqT8picfW"
+  },
+  {
+   "name": "SPCX / USDC",
+   "address": "FjuBy7jjf9DXj9d3R7cHpvcnoFW2iQxf7F7P3vqx4Jza",
+   "dex": "raydium-clmm",
+   "base_symbol": "SPCX",
+   "price_usd": 131.85236213790046,
+   "price_change_h24": 1.084,
+   "volume_h24": 3950468.78313435,
+   "reserve_usd": 2348379.0343,
+   "fdv_usd": 14084755.2981587,
+   "created_at": "2026-06-12T15:57:12Z",
+   "age_hours": 4315.42,
+   "buys_h24": 21276,
+   "sells_h24": 23940,
+   "url": "https://www.geckoterminal.com/solana/pools/FjuBy7jjf9DXj9d3R7cHpvcnoFW2iQxf7F7P3vqx4Jza"
+  },
+  {
+   "name": "STONK / SOL",
+   "address": "zxTpi4BtaWX3mgdAPoezkMD1hxx8CdeCfrqXMWvSCLX",
+   "dex": "meteora",
+   "base_symbol": "STONK",
+   "price_usd": 0.05975292967188465,
+   "price_change_h24": 7.742,
+   "volume_h24": 862446.370007906,
+   "reserve_usd": 471980.1243,
+   "fdv_usd": 45333319.5484859,
+   "created_at": "2026-08-12T10:51:40Z",
+   "age_hours": 2856.52,
+   "buys_h24": 3707,
+   "sells_h24": 4269,
+   "url": "https://www.geckoterminal.com/solana/pools/zxTpi4BtaWX3mgdAPoezkMD1hxx8CdeCfrqXMWvSCLX"
+  },
+  {
+   "name": "Blip / WBTC",
+   "address": "2SsqUyn6b56CVFYPuntD7Yjz9XMZVVjEq6CFySjof46c",
+   "dex": "pumpswap",
+   "base_symbol": "Blip",
+   "price_usd": 0.00013931852168119353,
+   "price_change_h24": -17.663,
+   "volume_h24": 230079.89872038,
+   "reserve_usd": 35036.4629,
+   "fdv_usd": 131843.508886136,
+   "created_at": "2026-12-06T12:26:44Z",
+   "age_hours": 70.93,
+   "buys_h24": 2866,
+   "sells_h24": 2509,
+   "url": "https://www.geckoterminal.com/solana/pools/2SsqUyn6b56CVFYPuntD7Yjz9XMZVVjEq6CFySjof46c"
+  },
+  {
+   "name": "STONK / SOL",
+   "address": "AfrddTGYwCVEQB1gxCAhR8i48o6qtxYqksdVkeLudEhg",
+   "dex": "orca",
+   "base_symbol": "STONK",
+   "price_usd": 0.06017478851809965,
+   "price_change_h24": 9.364,
+   "volume_h24": 1184598.4010816,
+   "reserve_usd": 974222.1874,
+   "fdv_usd": 45653375.1868793,
+   "created_at": "2026-08-05T03:58:13Z",
+   "age_hours": 3031.41,
+   "buys_h24": 2942,
+   "sells_h24": 2788,
+   "url": "https://www.geckoterminal.com/solana/pools/AfrddTGYwCVEQB1gxCAhR8i48o6qtxYqksdVkeLudEhg"
+  },
+  {
+   "name": "ALM / SOL",
+   "address": "HCJQeigNKtXYAhtaTUnBQVdhePZcJ923xT1yijvhFVad",
+   "dex": "pumpswap",
+   "base_symbol": "ALM",
+   "price_usd": 0.0009593550464345612,
+   "price_change_h24": 941.621,
+   "volume_h24": 2825316.15514622,
+   "reserve_usd": 65632.8956,
+   "fdv_usd": 947022.629953801,
+   "created_at": "2026-12-08T21:33:22Z",
+   "age_hours": 13.82,
+   "buys_h24": 98486,
+   "sells_h24": 28751,
+   "url": "https://www.geckoterminal.com/solana/pools/HCJQeigNKtXYAhtaTUnBQVdhePZcJ923xT1yijvhFVad"
+  },
+  {
+   "name": "SI / NVDAx",
+   "address": "B4VFURUHHzyt8YzBGBV9jiarBvjh1EbMAbRNBnNqaxUD",
+   "dex": "raydium",
+   "base_symbol": "SI",
+   "price_usd": 0.015550639660274604,
+   "price_change_h24": -3.432,
+   "volume_h24": 149326.574123764,
+   "reserve_usd": 468860.6521,
+   "fdv_usd": 15454065.7127871,
+   "created_at": "2026-09-21T15:45:01Z",
+   "age_hours": 1891.63,
+   "buys_h24": 236,
+   "sells_h24": 362,
+   "url": "https://www.geckoterminal.com/solana/pools/B4VFURUHHzyt8YzBGBV9jiarBvjh1EbMAbRNBnNqaxUD"
+  },
+  {
+   "name": "ACT / SOL",
+   "address": "B4PHSkL6CeZbxVqm1aUPQuVpc5ERFcaZj7u9dhtphmVX",
+   "dex": "raydium",
+   "base_symbol": "ACT",
+   "price_usd": 0.011513857199906516,
+   "price_change_h24": -1.357,
+   "volume_h24": 299387.075278836,
+   "reserve_usd": 1208830.6374,
+   "fdv_usd": 10917703.7729584,
+   "created_at": "2024-10-19T11:36:39Z",
+   "age_hours": 18743.77,
+   "buys_h24": 1806,
+   "sells_h24": 2224,
+   "url": "https://www.geckoterminal.com/solana/pools/B4PHSkL6CeZbxVqm1aUPQuVpc5ERFcaZj7u9dhtphmVX"
+  },
+  {
+   "name": "ETCHY / SOL",
+   "address": "3AVWFgZ2urZH62b7Lh7nSGjgymrmdb8N9LELvJ6vDmoN",
+   "dex": "meteora",
+   "base_symbol": "ETCHY",
+   "price_usd": 0.0033479357557717887,
+   "price_change_h24": 14.592,
+   "volume_h24": 759436.787504618,
+   "reserve_usd": 144449.8344,
+   "fdv_usd": 2965963.42958846,
+   "created_at": "2026-11-20T20:35:34Z",
+   "age_hours": 446.78,
+   "buys_h24": 2569,
+   "sells_h24": 2127,
+   "url": "https://www.geckoterminal.com/solana/pools/3AVWFgZ2urZH62b7Lh7nSGjgymrmdb8N9LELvJ6vDmoN"
+  },
+  {
+   "name": "JOB / SOL",
+   "address": "HAUVBmNthCFmG9SRXMvZ1GAXNpU955hkPdSAsC2cx4C8",
+   "dex": "pumpswap",
+   "base_symbol": "JOB",
+   "price_usd": 0.003339658699071609,
+   "price_change_h24": -7.454,
+   "volume_h24": 924338.067458694,
+   "reserve_usd": 205526.8546,
+   "fdv_usd": 3248397.57969843,
+   "created_at": "2026-10-27T19:13:28Z",
+   "age_hours": 1024.15,
+   "buys_h24": 9730,
+   "sells_h24": 8422,
+   "url": "https://www.geckoterminal.com/solana/pools/HAUVBmNthCFmG9SRXMvZ1GAXNpU955hkPdSAsC2cx4C8"
+  }
+ ],
+ "new_pools": {
+  "count": 20,
+  "window_minutes": 1.1,
+  "newest_at": "2026-12-09T11:20:19+00:00",
+  "oldest_at": "2026-12-09T11:19:15+00:00",
+  "median_reserve": 1614.8548999999998,
+  "under_10k": 17,
+  "dex_counts": {
+   "pumpswap": 2,
+   "pump-fun": 16,
+   "meteora-dbc": 2
+  },
+  "deepest": [
+   {
+    "name": "\u6881\u6770\u8d22 / SOL",
+    "address": "5iWCc9tK3aXpvAxtGnLfHGZhsVjPnMQqwfFzrEHjpWJ9",
+    "dex": "pumpswap",
+    "base_symbol": "\u6881\u6770\u8d22",
+    "price_usd": 0.0017486461269262893,
+    "price_change_h24": 5.196,
+    "volume_h24": 13059.8124675416,
+    "reserve_usd": 24735.6045,
+    "fdv_usd": 1720908.63,
+    "created_at": "2026-12-09T11:19:41Z",
+    "age_hours": 0.05,
+    "buys_h24": 73,
+    "sells_h24": 9,
+    "url": "https://www.geckoterminal.com/solana/pools/5iWCc9tK3aXpvAxtGnLfHGZhsVjPnMQqwfFzrEHjpWJ9"
+   },
+   {
+    "name": "$DRCHIP / SOL",
+    "address": "5DQ9YftZGpxWYW9cvibwCDAbJL9aEXNU8bYHLWrm93do",
+    "dex": "meteora-dbc",
+    "base_symbol": "$DRCHIP",
+    "price_usd": 2.4320038354953386e-05,
+    "price_change_h24": 155.921,
+    "volume_h24": 704.8343251464,
+    "reserve_usd": 23257.0541,
+    "fdv_usd": 24345.16939,
+    "created_at": "2026-12-09T11:19:37Z",
+    "age_hours": 0.05,
+    "buys_h24": 29,
+    "sells_h24": 21,
+    "url": "https://www.geckoterminal.com/solana/pools/5DQ9YftZGpxWYW9cvibwCDAbJL9aEXNU8bYHLWrm93do"
+   },
+   {
+    "name": "AMC / SOL",
+    "address": "477Hf2deeMGkq9NXeZWPSV6wzoYfXKzVx9vAEmepz12C",
+    "dex": "pump-fun",
+    "base_symbol": "AMC",
+    "price_usd": 7.5250977872737965e-06,
+    "price_change_h24": 1067.645,
+    "volume_h24": 1251.6811695063,
+    "reserve_usd": 15261.7569,
+    "fdv_usd": 39693.28808,
+    "created_at": "2026-12-09T11:19:32Z",
+    "age_hours": 0.05,
+    "buys_h24": 62,
+    "sells_h24": 55,
+    "url": "https://www.geckoterminal.com/solana/pools/477Hf2deeMGkq9NXeZWPSV6wzoYfXKzVx9vAEmepz12C"
+   }
+  ]
+ },
+ "mint_map": {
+  "Es9vMFrzaCERmJfrF4H2FYD4KCoNkY11McCe8BenwNYB": {
+   "id": "tether",
+   "symbol": "USDT",
+   "name": "Tether",
+   "price": 0.999634,
+   "change_24h": -0.00911,
+   "image": "https://coin-images.coingecko.com/coins/images/325/large/Tether.png?1696501661"
+  },
+  "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v": {
+   "id": "usd-coin",
+   "symbol": "USDC",
+   "name": "USDC",
+   "price": 0.999789,
+   "change_24h": 0.00661,
+   "image": "https://coin-images.coingecko.com/coins/images/6319/large/USDC.png?1769615602"
+  },
+  "USDSwr9ApdHk5bvJKMjzff41FfuX8bSxdKcR81vTwcA": {
+   "id": "usds",
+   "symbol": "USDS",
+   "name": "USDS",
+   "price": 0.999954,
+   "change_24h": -0.00434,
+   "image": "https://coin-images.coingecko.com/coins/images/39926/large/usds.webp?1726666683"
+  },
+  "5XZw2LKTyrfvfiskJ78AMpackRjPcyCif1WhUsPDuVqQ": {
+   "id": "wrapped-bitcoin",
+   "symbol": "WBTC",
+   "name": "Wrapped Bitcoin",
+   "price": 48541,
+   "change_24h": 1.34408,
+   "image": "https://coin-images.coingecko.com/coins/images/7598/large/WBTCLOGO.png?1764496367"
+  },
+  "LinkhB3afbBKb2EQQu7s7umdZceV3wcvAUJhQAfQ23L": {
+   "id": "chainlink",
+   "symbol": "LINK",
+   "name": "Chainlink",
+   "price": 7.3,
+   "change_24h": -2.96151,
+   "image": "https://coin-images.coingecko.com/coins/images/877/large/Chainlink_Logo_500.png?1760023405"
+  },
+  "cbbtcf3aa214zXHbiAZQwf4122FBYbraNdFqgw4iMij": {
+   "id": "coinbase-wrapped-btc",
+   "symbol": "CBBTC",
+   "name": "Coinbase Wrapped BTC",
+   "price": 48534,
+   "change_24h": 1.30375,
+   "image": "https://coin-images.coingecko.com/coins/images/40143/large/cbbtc.webp?1726136727"
+  },
+  "DEkqHyPN7GMRJ5cArtQFAWefqbZb33Hyf6s5iCwjEonT": {
+   "id": "ethena-usde",
+   "symbol": "USDE",
+   "name": "Ethena USDe",
+   "price": 0.99973,
+   "change_24h": -0.00109,
+   "image": "https://coin-images.coingecko.com/coins/images/33613/large/usde.png?1733810059"
+  },
+  "2u1tszSeqZ3qBWF3uNGPFc8TzMk2tdiwknnRMWGWjGWH": {
+   "id": "global-dollar",
+   "symbol": "USDG",
+   "name": "Global Dollar",
+   "price": 1.0,
+   "change_24h": 0.00129,
+   "image": "https://coin-images.coingecko.com/coins/images/51281/large/GDN_USDG_Token_200x200.png?1730484111"
+  },
+  "2b1kV6DkPAnxd5ixfnxCpjxmKwqjjaYmCZfHsFu24GXo": {
+   "id": "paypal-usd",
+   "symbol": "PYUSD",
+   "name": "PayPal USD",
+   "price": 1.0,
+   "change_24h": -0.00015,
+   "image": "https://coin-images.coingecko.com/coins/images/31212/large/PYUSD_Token_Logo_2x.png?1765987788"
+  },
+  "A1KLoBrKBde8Ty9qtNQUtq3C2ortoC3u7twggz7sEto6": {
+   "id": "ondo-us-dollar-yield",
+   "symbol": "USDY",
+   "name": "Ondo US Dollar Yield",
+   "price": 1.16,
+   "change_24h": 0.01617,
+   "image": "https://coin-images.coingecko.com/coins/images/31700/large/usdy_%281%29.png?1696530524"
+  },
+  "7LWanZteUKtvFjv4MHYgKXXdAuCQYFPJysL9pxxdRQGn": {
+   "id": "hashnote-usyc",
+   "symbol": "USYC",
+   "name": "Circle USYC",
+   "price": 1.15,
+   "change_24h": 0.00904,
+   "image": "https://coin-images.coingecko.com/coins/images/51054/large/Hashnote_SDYC_200x200.png?1730370965"
+  },
+  "USD1ttGY1N17NEEHLmELoaybftRBUSErhqYiQzvEmuB": {
+   "id": "usd1-wlfi",
+   "symbol": "USD1",
+   "name": "USD1",
+   "price": 0.999049,
+   "change_24h": -0.01396,
+   "image": "https://coin-images.coingecko.com/coins/images/54977/large/USD1_1000x1000_transparent.png?1749297002"
+  },
+  "GyWgeqpy5GueU2YbkE8xqUeVEokCMMCEeUrfbtMw6phr": {
+   "id": "blackrock-usd-institutional-digital-liquidity-fund",
+   "symbol": "BUIDL",
+   "name": "BlackRock USD Institutional Digital Liquidity Fund",
+   "price": 1.0,
+   "change_24h": 0.0,
+   "image": "https://coin-images.coingecko.com/coins/images/36291/large/blackrock.png?1711013223"
+  },
+  "5GgRAEmv8ZxF2PR5hY72Qs5x1bnQ6UK2RbTPoqJ3wSwW": {
+   "id": "pax-gold",
+   "symbol": "PAXG",
+   "name": "PAX Gold",
+   "price": 3754.47,
+   "change_24h": -0.18543,
+   "image": "https://coin-images.coingecko.com/coins/images/9519/large/asset-paxg.png?1785284785"
+  },
+  "ousd2mJsPEckLHcSCDxyKD7NDGARZcfLbDZkKiatYHB": {
+   "id": "open-usd",
+   "symbol": "OUSD",
+   "name": "Open USD",
+   "price": 0.99967,
+   "change_24h": -0.0061,
+   "image": "https://coin-images.coingecko.com/coins/images/102174264/large/open_standard.png?1782864430"
+  },
+  "72QvBVwpxqmheEPfaCwWSWqEFsUy3rhWt6JhQBMNTwD1": {
+   "id": "ethena",
+   "symbol": "ENA",
+   "name": "Ethena",
+   "price": 0.102553,
+   "change_24h": 13.39862,
+   "image": "https://coin-images.coingecko.com/coins/images/36530/large/ethena.png?1711701436"
+  },
+  "AavE1kKKnesPw4MuRJmJ9jZs9QzEE8CPxQ3ViczUDfc1": {
+   "id": "aave",
+   "symbol": "AAVE",
+   "name": "Aave",
+   "price": 88.47,
+   "change_24h": -3.68581,
+   "image": "https://coin-images.coingecko.com/coins/images/12645/large/aave-token-round.png?1720472354"
+  },
+  "Eh6XEPhSwoLv5wFApukmnaVSHQ6sAnoD9BmgmwQoN2sN": {
+   "id": "ethena-staked-usde",
+   "symbol": "SUSDE",
+   "name": "Ethena Staked USDe",
+   "price": 1.26,
+   "change_24h": -0.02092,
+   "image": "https://coin-images.coingecko.com/coins/images/33669/large/sUSDe-Symbol-Color.png?1716307680"
+  },
+  "72puLt71H93Z9CzHuBRTwFpL4TG3WZUhnoCC7p8gxigu": {
+   "id": "usdgo",
+   "symbol": "USDGO",
+   "name": "USDGO",
+   "price": 1.0,
+   "change_24h": -0.0021,
+   "image": "https://coin-images.coingecko.com/coins/images/102172077/large/USDGO_Primary_Icon.png?1789694084"
+  },
+  "So11111111111111111111111111111111111111112": {
+   "id": "solana",
+   "symbol": "SOL",
+   "name": "Solana",
+   "price": 60.48,
+   "change_24h": 0.32925,
+   "image": "https://coin-images.coingecko.com/coins/images/4128/large/solana.png?1718769756"
+  },
+  "pumpCmXqMfrsAkQ5r49WcJnRayYRqmXz6ae8H7H9Dfn": {
+   "id": "pump-fun",
+   "symbol": "PUMP",
+   "name": "Pump.fun",
+   "price": 0.00238512,
+   "change_24h": -2.68207,
+   "image": "https://coin-images.coingecko.com/coins/images/67164/large/pump.jpg?1751949376"
+  },
+  "CCz3SGVziFeLYk2xfEstkiqJfYkjaSWb2GCABYsVcjo2": {
+   "id": "superstate-short-duration-us-government-securities-fund-ustb",
+   "symbol": "USTB",
+   "name": "Invesco Short Duration US Government Securities Fund",
+   "price": 11.31,
+   "change_24h": 0.02949,
+   "image": "https://coin-images.coingecko.com/coins/images/35012/large/Invesco_icon_lg.png?1780816895"
+  },
+  "APhcqtzE73es3KAGiVksZFMLGwJDiAey5qZKUrQHEHfS": {
+   "id": "sofiusd",
+   "symbol": "SOFID",
+   "name": "SoFiUSD",
+   "price": 0.999593,
+   "change_24h": 0.01199,
+   "image": "https://coin-images.coingecko.com/coins/images/71688/large/CRY25-3266080_StableCoinLogo.png?1768922282"
+  },
+  "JUPyiwrYJFskUPiHa7hkeR8VUtAeFoSYbKedZNsDvCN": {
+   "id": "jupiter-exchange-solana",
+   "symbol": "JUP",
+   "name": "Jupiter",
+   "price": 0.197776,
+   "change_24h": -1.52891,
+   "image": "https://coin-images.coingecko.com/coins/images/34188/large/jup.png?1704266489"
+  },
+  "AAAJXeGjpKu7W3X4QTSU4pm1Wbj4G2LPcdg7A6xJLLyG": {
+   "id": "janus-henderson-anemoy-aaa-clo-fund",
+   "symbol": "JAAA",
+   "name": "Janus Henderson Anemoy AAA CLO Fund",
+   "price": 1.06,
+   "change_24h": 0.02076,
+   "image": "https://coin-images.coingecko.com/coins/images/70446/large/jaaa.png?1762078666"
+  },
+  "J1toso1uCk3RLmjorhTtrVwY9HJ7X8V9yYac6Y7kGCPn": {
+   "id": "jito-staked-sol",
+   "symbol": "JITOSOL",
+   "name": "Jito Staked SOL",
+   "price": 79.5,
+   "change_24h": 0.50751,
+   "image": "https://coin-images.coingecko.com/coins/images/28046/large/JitoSOL_Token_Logo_Green.png?1779807693"
+  },
+  "AvZZF1YaZDziPY2RCK4oJrRVrbN3mTD9NL24hPeaZeUj": {
+   "id": "syrupusdc",
+   "symbol": "SYRUPUSDC",
+   "name": "syrupUSDC",
+   "price": 1.2,
+   "change_24h": 0.00712,
+   "image": "https://coin-images.coingecko.com/coins/images/54658/large/syrupUSDC.png?1790836003"
+  },
+  "rndrizKT3MK1iimdxRdWabcF7Zg7AR5T4nud4EkHBof": {
+   "id": "render-token",
+   "symbol": "RENDER",
+   "name": "Render",
+   "price": 1.069,
+   "change_24h": -3.51269,
+   "image": "https://coin-images.coingecko.com/coins/images/11636/large/rndr.png?1696511529"
+  },
+  "27G8MtK7VtTcCHkpASjSDdkWWYfoqT6ggEuKidVJidD4": {
+   "id": "jupiter-perpetuals-liquidity-provider-token",
+   "symbol": "JLP",
+   "name": "Jupiter Perpetuals Liquidity Provider Token",
+   "price": 3.31,
+   "change_24h": 0.26924,
+   "image": "https://coin-images.coingecko.com/coins/images/33094/large/jlp.png?1700631386"
+  },
+  "BNso1VUJnh4zcfpZa6986Ea66P6TCp59hvtNJ8b1X85": {
+   "id": "binance-staked-sol",
+   "symbol": "BNSOL",
+   "name": "Binance Staked SOL",
+   "price": 69.11,
+   "change_24h": 0.46964,
+   "image": "https://coin-images.coingecko.com/coins/images/40132/large/bnsol.png?1725968367"
+  },
+  "HzwqbKZw8HxMN6bF2yFZNrht3c2iXXzpKcFu7uBEDKtr": {
+   "id": "euro-coin",
+   "symbol": "EURC",
+   "name": "EURC",
+   "price": 1.086,
+   "change_24h": 0.06675,
+   "image": "https://coin-images.coingecko.com/coins/images/26045/large/EURC.png?1769615705"
+  },
+  "1NJMqVM4PadjuzYmeB7zV7q7DV8oB3ExaQCd9x6KsLz": {
+   "id": "injective-protocol",
+   "symbol": "INJ",
+   "name": "Injective",
+   "price": 5.11,
+   "change_24h": 1.16101,
+   "image": "https://coin-images.coingecko.com/coins/images/12882/large/Other_200x200.png?1738782212"
+  },
+  "4qQeZ5LwSz6HuupUu8jCtgXyW1mYQcNbFAW1sWZp89HL": {
+   "id": "pancakeswap-token",
+   "symbol": "CAKE",
+   "name": "PancakeSwap",
+   "price": 1.33,
+   "change_24h": -0.21205,
+   "image": "https://coin-images.coingecko.com/coins/images/12632/large/pancakeswap-cake-logo_%281%29.png?1696512440"
+  },
+  "59obFNBzyTBGowrkif5uK7ojS58vsuWz3ZCvg6tfZAGw": {
+   "id": "payfi-strategy-token-usdc",
+   "symbol": "PSTUSDC",
+   "name": "PayFi Strategy Token USDC",
+   "price": 1.15,
+   "change_24h": 0.00453,
+   "image": "https://coin-images.coingecko.com/coins/images/69283/large/psdtusdc.png?1758096245"
+  },
+  "sUSDai6Y3GxysDEtA9BVcEFTaog6UZpYUVxJiMhAKYE": {
+   "id": "susdai",
+   "symbol": "SUSDAI",
+   "name": "Staked USDai",
+   "price": 1.13,
+   "change_24h": -0.01936,
+   "image": "https://coin-images.coingecko.com/coins/images/55861/large/sUSDai_Token_Full_Glyph.png?1755229072"
+  },
+  "3orqhCKM5admbcHkHQhRAEKbXhUT5VPgsQqz7fBa6QdF": {
+   "id": "ignition-fbtc",
+   "symbol": "FBTC",
+   "name": "Function FBTC",
+   "price": 48503,
+   "change_24h": 1.3438,
+   "image": "https://coin-images.coingecko.com/coins/images/39182/large/Function_Token_%282%29.png?1760254065"
+  },
+  "HsRpHQn6VbyMs5b5j5SV6xQ2VvpvvCCzu19GjytVSCoz": {
+   "id": "starknet",
+   "symbol": "STRK",
+   "name": "Starknet",
+   "price": 0.04266384,
+   "change_24h": -19.98518,
+   "image": "https://coin-images.coingecko.com/coins/images/26433/large/starknet.png?1696525507"
+  },
+  "3b8X44fLF9ooXaUm3hhSgjpmVs6rZZ3pPoGnGahc3Uu7": {
+   "id": "hastra-prime",
+   "symbol": "PRIME",
+   "name": "Hastra PRIME",
+   "price": 1.075,
+   "change_24h": 0.02519,
+   "image": "https://coin-images.coingecko.com/coins/images/71002/large/Frame_427319702.png?1765093510"
+  },
+  "HZ1JovNiVvGrGNiiYvEozEVgZ58xaU3RKwX8eACQBCt3": {
+   "id": "pyth-network",
+   "symbol": "PYTH",
+   "name": "Pyth Network",
+   "price": 0.04076769,
+   "change_24h": -3.71574,
+   "image": "https://coin-images.coingecko.com/coins/images/31924/large/pyth.png?1701245725"
+  },
+  "8yXrtJ54jZtE84xEBzTESKuegjcAkAuDrdAhRd8i8n3T": {
+   "id": "usdtb",
+   "symbol": "USDTB",
+   "name": "USDtb",
+   "price": 0.999485,
+   "change_24h": -0.01785,
+   "image": "https://coin-images.coingecko.com/coins/images/52804/large/76357aa8-4ef7-446c-bad3-a3f944eeec7a.jpeg?1758277468"
+  },
+  "4k3Dyjzvzp8eMZWUXbBCjEvwSkkk59S5iCNLY3QrkX6R": {
+   "id": "raydium",
+   "symbol": "RAY",
+   "name": "Raydium",
+   "price": 1.18,
+   "change_24h": -3.55473,
+   "image": "https://coin-images.coingecko.com/coins/images/13928/large/PSigc4ie_400x400.jpg?1696513668"
+  },
+  "i7u4r16TcsJTgq1kAG8opmVZyVnAKBwLKu6ZPMwzxNc": {
+   "id": "ousg",
+   "symbol": "OUSG",
+   "name": "Ondo Short-Term U.S. Government Bond Fund",
+   "price": 117.55,
+   "change_24h": 0.00948,
+   "image": "https://coin-images.coingecko.com/coins/images/29023/large/OUSG.png?1696527993"
+  },
+  "2uxaYT1fVrp6Fg2BrxQcyKSW91hefM6dG9krpbeDiirT": {
+   "id": "re-protocol-reusd",
+   "symbol": "REUSD",
+   "name": "Re Protocol reUSD",
+   "price": 1.12,
+   "change_24h": 0.00448,
+   "image": "https://coin-images.coingecko.com/coins/images/66291/large/Points_Program_Group_91.png?1749676055"
+  },
+  "Dso1bDeDjCQxTrWHqUUi63oBvV7Mdm6WaobLbQ7gnPQ": {
+   "id": "drift-staked-sol",
+   "symbol": "DSOL",
+   "name": "Drift Staked SOL",
+   "price": 128.92,
+   "change_24h": null,
+   "image": "https://coin-images.coingecko.com/coins/images/37479/large/solana.png?1714471411"
+  },
+  "jupSoLaHXQiZZTSfEWMTRRgpnyFm8f6sZdosWBjx93v": {
+   "id": "jupiter-staked-sol",
+   "symbol": "JUPSOL",
+   "name": "Jupiter Staked SOL",
+   "price": 74.03,
+   "change_24h": 0.52652,
+   "image": "https://coin-images.coingecko.com/coins/images/37482/large/jupsol.png?1714473916"
+  },
+  "SoLvHDFVstC74Jr9eNLTDoG4goSUsn1RENmjNtFKZvW": {
+   "id": "solv-btc",
+   "symbol": "SOLVBTC",
+   "name": "Solv Protocol BTC",
+   "price": 48254,
+   "change_24h": 1.7991,
+   "image": "https://coin-images.coingecko.com/coins/images/36800/large/solvBTC.png?1719810684"
+  },
+  "HAYQtfJEQ9DbDbaHEhxfGsWbSZ3ywthdsVB3PuB72DYe": {
+   "id": "apxusd",
+   "symbol": "APXUSD",
+   "name": "apxUSD",
+   "price": 0.895537,
+   "change_24h": -0.96273,
+   "image": "https://coin-images.coingecko.com/coins/images/102172243/large/apxUSD.png?1772448502"
+  },
+  "5Y8NV33Vv7WbnLfq3zBcKSdYPrk7g2KoiQoe7M2tcxp5": {
+   "id": "onyc",
+   "symbol": "ONYC",
+   "name": "OnRe Tokenized Reinsurance",
+   "price": 1.17,
+   "change_24h": -0.08731,
+   "image": "https://coin-images.coingecko.com/coins/images/67072/large/3D_ONYC.png?1779524172"
+  },
+  "J3NKxxXZcnNiMjKw9hYb2K4LUxgwB6t1FtPtQVsv3KFr": {
+   "id": "spx6900",
+   "symbol": "SPX",
+   "name": "SPX6900",
+   "price": 0.253833,
+   "change_24h": -2.93372,
+   "image": "https://coin-images.coingecko.com/coins/images/31401/large/centeredcoin_%281%29.png?1737048493"
+  },
+  "8fr7WGTVFszfyNWRMXj6fRjZZAnDwmXwEpCrtzmUkdih": {
+   "id": "hastra-wrapped-ylds",
+   "symbol": "WYLDS",
+   "name": "Hastra Wrapped YLDS",
+   "price": 0.999125,
+   "change_24h": null,
+   "image": "https://coin-images.coingecko.com/coins/images/71001/large/wYLDS_Token.png?1765093251"
+  },
+  "6p6xgHyF7AeE6TZkSmFsko444wqoP15icUSqi2jfGiPN": {
+   "id": "official-trump",
+   "symbol": "TRUMP",
+   "name": "Official Trump",
+   "price": 0.733313,
+   "change_24h": -4.14775,
+   "image": "https://coin-images.coingecko.com/coins/images/53746/large/trump.png?1737171561"
+  },
+  "LBTCgU4b3wsFKsPwBn1rRZDx5DoFutM6RPiEt1TPDsY": {
+   "id": "lombard-staked-btc",
+   "symbol": "LBTC",
+   "name": "Lombard BTC",
+   "price": 48588,
+   "change_24h": 1.39898,
+   "image": "https://coin-images.coingecko.com/coins/images/39969/large/lbtc-token-circle-200.png?1786635984"
+  },
+  "sctmB7GPi5L2Q5G9tUSzXvhZ4YiDMEGcRov9KfArQpx": {
+   "id": "dfdv-staked-sol",
+   "symbol": "DFDVSOL",
+   "name": "DFDV Staked SOL",
+   "price": 116.55,
+   "change_24h": null,
+   "image": "https://coin-images.coingecko.com/coins/images/67139/large/lst.png?1751870054"
+  },
+  "2Xva1NeLRuBFdK41gEuXqgeWtnKKDve9PKeCnMEpNG6K": {
+   "id": "olympus",
+   "symbol": "OHM",
+   "name": "Olympus",
+   "price": 14.44,
+   "change_24h": 1.09595,
+   "image": "https://coin-images.coingecko.com/coins/images/14483/large/token_OHM_%281%29.png?1696514169"
+  },
+  "2zMMhcVQEXDtdE6vsFS7S7D5oUodfJHE8vd1gnBouauv": {
+   "id": "pudgy-penguins",
+   "symbol": "PENGU",
+   "name": "Pudgy Penguins",
+   "price": 0.00330682,
+   "change_24h": -2.77618,
+   "image": "https://coin-images.coingecko.com/coins/images/52622/large/PUDGY_PENGUINS_PENGU_PFP.png?1733809110"
+  },
+  "Grass7B4RdKfBCjTKgSqnXkqjwiGvQyFbuSCUJr3XXjs": {
+   "id": "grass",
+   "symbol": "GRASS",
+   "name": "Grass",
+   "price": 0.27733,
+   "change_24h": -3.95575,
+   "image": "https://coin-images.coingecko.com/coins/images/40094/large/Grass.jpg?1725697048"
+  },
+  "WLFinEv6ypjkczcS83FZqFpgFZYwQXutRbxGe7oC16g": {
+   "id": "world-liberty-financial",
+   "symbol": "WLFI",
+   "name": "World Liberty Financial",
+   "price": 0.0073968,
+   "change_24h": 1.59364,
+   "image": "https://coin-images.coingecko.com/coins/images/50767/large/wlfi.png?1756438915"
+  },
+  "DghpMkatCiUsofbTmid3M3kAbDTPqDwKiYHnudXeGG52": {
+   "id": "societe-generale-forge-eurcv",
+   "symbol": "EURCV",
+   "name": "EUR CoinVertible",
+   "price": 1.086,
+   "change_24h": 0.06133,
+   "image": "https://coin-images.coingecko.com/coins/images/33415/large/eurcv_%281%29.png?1701752017"
+  },
+  "6FrrzDk5mQARGc1TDYoyVnSyRdds1t4PbtohCD6p3tgG": {
+   "id": "usx",
+   "symbol": "USX",
+   "name": "USX",
+   "price": 0.999496,
+   "change_24h": 0.03361,
+   "image": "https://coin-images.coingecko.com/coins/images/68429/large/Solstice_Icons_for_DEX_512x512_USX.png?1755718377"
+  },
+  "3iQL8BFS2vE7mww4ehAqQHAsbmRNCrPxizWAT2Zfyr9y": {
+   "id": "virtual-protocol",
+   "symbol": "VIRTUAL",
+   "name": "Virtuals Protocol",
+   "price": 0.261047,
+   "change_24h": -3.30985,
+   "image": "https://coin-images.coingecko.com/coins/images/34057/large/LOGOMARK.png?1708356054"
+  },
+  "gtBTCGWvSRYYoZpU9UZj6i3eUGUpgksXzzsbHk2K9So": {
+   "id": "gate-wrapped-btc",
+   "symbol": "GTBTC",
+   "name": "Gate Wrapped BTC",
+   "price": 48808,
+   "change_24h": 1.51156,
+   "image": "https://coin-images.coingecko.com/coins/images/68496/large/17557587474808c2d3f7d34aaa2709dc3e07c62305.png?1755935255"
+  },
+  "DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263": {
+   "id": "bonk",
+   "symbol": "BONK",
+   "name": "Bonk",
+   "price": 1.89e-06,
+   "change_24h": -2.13489,
+   "image": "https://coin-images.coingecko.com/coins/images/28600/large/bonk.jpg?1696527587"
+  },
+  "GArhnnDj3GYhmQeApKVXaRv4TQFwhPcs3SNF6FXsTeXq": {
+   "id": "nest-blackopal-liquidstone-ii-vault",
+   "symbol": "NOPAL",
+   "name": "Nest BlackOpal LiquidStone II Vault",
+   "price": 1.12,
+   "change_24h": 0.02788,
+   "image": "https://coin-images.coingecko.com/coins/images/70787/large/BlackOpal_Vault.png?1763752532"
+  },
+  "BPxxfRCXkUVhig4HS1Lh7kZqV6SPJhzfEk4x6fVBjPCy": {
+   "id": "backpack",
+   "symbol": "BP",
+   "name": "Backpack",
+   "price": 0.640358,
+   "change_24h": 2.25532,
+   "image": "https://coin-images.coingecko.com/coins/images/102171961/large/image_%285%29.png?1774269858"
+  },
+  "4eDf52YYzL6i6gbZ6FXqrLUPXbtP61f1gPSFM66M4XHe": {
+   "id": "soon-2",
+   "symbol": "SOON",
+   "name": "SOON",
+   "price": 0.226246,
+   "change_24h": 2.76394,
+   "image": "https://coin-images.coingecko.com/coins/images/55124/large/red_2.PNG?1743843131"
+  },
+  "AUSD1jCcCyPLybk1YnvPWsHQSrZ46dxwoMniN4N2UEB9": {
+   "id": "agora-dollar",
+   "symbol": "AUSD",
+   "name": "AUSD",
+   "price": 0.999339,
+   "change_24h": -0.02605,
+   "image": "https://coin-images.coingecko.com/coins/images/39284/large/AUSD_1024px.png?1764684132"
+  },
+  "6DNSN2BJsaPFdFFc1zP37kkeNe4Usc1Sqkzr9C9vPWcU": {
+   "id": "tbtc",
+   "symbol": "TBTC",
+   "name": "tBTC",
+   "price": 48524,
+   "change_24h": 1.48436,
+   "image": "https://coin-images.coingecko.com/coins/images/11224/large/0x18084fba666a33d37592fa2633fd49a74dd93a88.png?1696511155"
+  },
+  "CASHx9KJUStyftLFWGvEVf59SGeG9sh5FfcnZMVPCASH": {
+   "id": "cash-4",
+   "symbol": "CASH",
+   "name": "CASH",
+   "price": 0.999696,
+   "change_24h": 0.03305,
+   "image": "https://coin-images.coingecko.com/coins/images/69679/large/cash.jpg?1759283906"
+  },
+  "ZBCNpuD7YMXzTHB2fhGkGi78MNsHGLRXUhRewNRm9RU": {
+   "id": "zebec-network",
+   "symbol": "ZBCN",
+   "name": "Zebec Network",
+   "price": 0.00133418,
+   "change_24h": -2.66963,
+   "image": "https://coin-images.coingecko.com/coins/images/37052/large/zbcn.jpeg?1713168241"
+  },
+  "7JA5eZdCzztSfQbJvS8aVVxMFfd81Rs9VvwnocV1mKHu": {
+   "id": "geodnet",
+   "symbol": "GEOD",
+   "name": "Geodnet",
+   "price": 0.176853,
+   "change_24h": -0.73018,
+   "image": "https://coin-images.coingecko.com/coins/images/31608/large/Circular_White.png?1696530424"
+  },
+  "mSoLzYCxHdYgdzU16g5QSh3i5K3z3KZK7ytfqcJm7So": {
+   "id": "msol",
+   "symbol": "MSOL",
+   "name": "Marinade Staked SOL",
+   "price": 85.93,
+   "change_24h": 0.43824,
+   "image": "https://coin-images.coingecko.com/coins/images/17752/large/mSOL.png?1696517278"
+  },
+  "Xsc9qvGR1efVDFGLrVsmkzv3qi45LTBjeUKSPmx9qEh": {
+   "id": "nvidia-xstock",
+   "symbol": "NVDAX",
+   "name": "NVIDIA xStock",
+   "price": 129.14,
+   "change_24h": -3.19012,
+   "image": "https://coin-images.coingecko.com/coins/images/55633/large/Ticker_NVDA__Company_Name_NVIDIA_Corp__size_200x200_2x.png?1746862704"
+  },
+  "CARDSccUMFKoPRZxt5vt3ksUbxEFEcnZ3H2pd3dKxYjp": {
+   "id": "collector-crypt",
+   "symbol": "CARDS",
+   "name": "Collector Crypt",
+   "price": 0.133782,
+   "change_24h": 3.93868,
+   "image": "https://coin-images.coingecko.com/coins/images/68728/large/cards-logo.jpeg?1756534539"
+  },
+  "3dQTr7ror2QPKQ3GbBCokJUmjErGg8kTJzdnYjNfvi3Z": {
+   "id": "swissborg",
+   "symbol": "BORG",
+   "name": "SwissBorg",
+   "price": 0.119137,
+   "change_24h": 0.45534,
+   "image": "https://coin-images.coingecko.com/coins/images/2117/large/YJUrRy7r_400x400.png?1696503083"
+  },
+  "Ex8hKasfFCfj3yGuN5TyYRUjHePgVs3uYUJRT8geT7rv": {
+   "id": "apyusd",
+   "symbol": "APYUSD",
+   "name": "apyUSD",
+   "price": 1.29,
+   "change_24h": -1.03933,
+   "image": "https://coin-images.coingecko.com/coins/images/102172527/large/apyUSD.png?1773763322"
+  },
+  "KMNo3nJsBXfcpJTVhZcXLW7RmTwTt4GVFE7suUBo9sS": {
+   "id": "kamino",
+   "symbol": "KMNO",
+   "name": "Kamino",
+   "price": 0.01866765,
+   "change_24h": -2.3329,
+   "image": "https://coin-images.coingecko.com/coins/images/35801/large/Kamino_200x200.png?1767944671"
+  },
+  "EKpQGSJtjMFqKZ9KQanSqYXRcF8fBopzLHYxdM65zcjm": {
+   "id": "dogwifcoin",
+   "symbol": "WIF",
+   "name": "dogwifhat",
+   "price": 0.115154,
+   "change_24h": -7.8634,
+   "image": "https://coin-images.coingecko.com/coins/images/33566/large/dogwifhat.jpg?1702499428"
+  },
+  "5oVNBeEEQvYi1cX3ir8Dx5n1P7pdxydbGF2X4TxVusJm": {
+   "id": "socean-staked-sol",
+   "symbol": "INF",
+   "name": "Sanctum Infinity",
+   "price": 88.79,
+   "change_24h": 0.38041,
+   "image": "https://coin-images.coingecko.com/coins/images/18468/large/infSOL.png?1710325032"
+  },
+  "GNE6oDS6jHrfaV3GQVVCCp37fDnT7PiPuewMKBj2bqNm": {
+   "id": "hastra-auto",
+   "symbol": "AUTO",
+   "name": "Hastra AUTO",
+   "price": 1.042,
+   "change_24h": 0.02205,
+   "image": "https://coin-images.coingecko.com/coins/images/102174221/large/AUTO_200x200_%281%29.png?1782569824"
+  },
+  "AymATz4TCL9sWNEEV9Kvyz45CHVhDZ6kUgjTJPzLpU9P": {
+   "id": "tether-gold-tokens",
+   "symbol": "XAUT0",
+   "name": "Tether Gold Tokens",
+   "price": 3755.27,
+   "change_24h": -0.18164,
+   "image": "https://coin-images.coingecko.com/coins/images/66560/large/XAUt0_Token_Icon_Gold.png?1749747942"
+  },
+  "XsueG8BtpquVJX9LVLLEGuViXUungE6WmK5YZ3p3bd1": {
+   "id": "circle-xstock",
+   "symbol": "CRCLX",
+   "name": "Circle xStock",
+   "price": 47.34,
+   "change_24h": 2.18451,
+   "image": "https://coin-images.coingecko.com/coins/images/66918/large/CRCLx.png?1751052233"
+  },
+  "4Zp52aF4hZi9fzH19xpbWKYKQvgLyCN67KFbrQDqeTKh": {
+   "id": "zama",
+   "symbol": "ZAMA",
+   "name": "Zama",
+   "price": 0.041934,
+   "change_24h": -8.35783,
+   "image": "https://coin-images.coingecko.com/coins/images/70921/large/zama.png?1764591992"
+  },
+  "pSo1f9nQXWgXibFtKf7NWYxb5enAM4qfP6UJSiXRQfL": {
+   "id": "phantom-staked-sol",
+   "symbol": "PSOL",
+   "name": "Phantom Staked SOL",
+   "price": 66.95,
+   "change_24h": 0.18479,
+   "image": "https://coin-images.coingecko.com/coins/images/55849/large/PSOL.png?1747410026"
+  },
+  "Xs78JED6PFZxWc2wCEPspZW9kL3Se5J7L5TChKgsidH": {
+   "id": "strategy-pp-variable-xstock",
+   "symbol": "STRCX",
+   "name": "Strategy PP Variable xStock",
+   "price": 90.92,
+   "change_24h": -1.12687,
+   "image": "https://coin-images.coingecko.com/coins/images/71033/large/Ticker_STRCx__Company_Name_Strategy_PP_Variable__size_200x200.png?1765380234"
+  },
+  "BCNT4t3rv5Hva8RnUtJUJLnxzeFAabcYp8CghC1SmWin": {
+   "id": "bc-token",
+   "symbol": "BC",
+   "name": "BCGame Coin",
+   "price": 0.02970672,
+   "change_24h": 0.68854,
+   "image": "https://coin-images.coingecko.com/coins/images/53197/large/Graphic_Only-200black.png?1746867614"
+  },
+  "METvsvVRapdj9cFLzq4Tr43xK4tAjQfwX76z3n6mWQL": {
+   "id": "meteora",
+   "symbol": "MET",
+   "name": "Meteora",
+   "price": 0.164496,
+   "change_24h": 2.03904,
+   "image": "https://coin-images.coingecko.com/coins/images/69110/large/meteora.png?1757517561"
+  },
+  "7bxM8cRFZpzonzZtzmrcWHNX1dijrEVU4VkjjtVyBmqE": {
+   "id": "wrapped-savings-rusd",
+   "symbol": "WSRUSD",
+   "name": "Wrapped Savings rUSD",
+   "price": 1.11,
+   "change_24h": 0.01586,
+   "image": "https://coin-images.coingecko.com/coins/images/66163/large/wsrUSD.png?1748500965"
+  },
+  "DuEy8wWrzCUun5ZbbG9hkVqXqqicpTQw8gB7nEAzpCHQ": {
+   "id": "instadapp",
+   "symbol": "FLUID",
+   "name": "Fluid",
+   "price": 1.072,
+   "change_24h": -0.53915,
+   "image": "https://coin-images.coingecko.com/coins/images/14688/large/Frame_1686566116_%281%29_%281%29.png?1784708239"
+  },
+  "3GJfXJvPcjuAu6VQZmcs9pAXQau8nz3z88CCpBztgQSv": {
+   "id": "allunity-chf",
+   "symbol": "CHFAU",
+   "name": "AllUnity CHF",
+   "price": 1.17,
+   "change_24h": -0.29804,
+   "image": "https://coin-images.coingecko.com/coins/images/102172300/large/CHFAU_red.png?1782278502"
+  },
+  "Dz9mQ9NzkBcCsuGPFJ3r1bS4wgqKMHBPiVuniW8Mbonk": {
+   "id": "useless-3",
+   "symbol": "USELESS",
+   "name": "Useless Coin",
+   "price": 0.087266,
+   "change_24h": 4.05359,
+   "image": "https://coin-images.coingecko.com/coins/images/55684/large/coingeckoupdate.png?1755203747"
+  },
+  "DrZ26cKJDksVRWib3DVVsjo9eeXccc7hKhDJviiYEEZY": {
+   "id": "yzy",
+   "symbol": "YZY",
+   "name": "YZY",
+   "price": 0.288144,
+   "change_24h": -0.0184,
+   "image": "https://coin-images.coingecko.com/coins/images/68439/large/yzy.png?1755756963"
+  },
+  "dawn7ZUF7h7anFuEsDdAU1Y3HYwikwqNMAENZsQJdNL": {
+   "id": "usd-infra",
+   "symbol": "USD.INFRA",
+   "name": "USD.infra",
+   "price": 0.99722,
+   "change_24h": -0.06141,
+   "image": "https://coin-images.coingecko.com/coins/images/102178896/large/USD.infra_Circle_Dark_BG.png?1790620647"
+  },
+  "EPeUFDgHRxs9xxEPVaL6kfGQvCon7jmAWKVUHuux1Tpz": {
+   "id": "basic-attention-token",
+   "symbol": "BAT",
+   "name": "Basic Attention",
+   "price": 0.057087,
+   "change_24h": -4.28309,
+   "image": "https://coin-images.coingecko.com/coins/images/677/large/basic-attention-token.png?1696501867"
+  },
+  "GzX1ireZDU865FiMaKrdVB1H6AE8LAqWYCg6chrMrfBw": {
+   "id": "frax-usd",
+   "symbol": "FRXUSD",
+   "name": "Frax USD",
+   "price": 0.999519,
+   "change_24h": -0.05036,
+   "image": "https://coin-images.coingecko.com/coins/images/53963/large/frxUSD.png?1737792154"
+  },
+  "BNpRagRShfkNd9hg3QRDWuJADH7j187jViNTnHMvhWL5": {
+   "id": "ozapay",
+   "symbol": "OZA",
+   "name": "Ozapay",
+   "price": 0.092924,
+   "change_24h": -0.62588,
+   "image": "https://coin-images.coingecko.com/coins/images/69784/large/Jeton_Ozapay_circulaire_isol%C3%A9.png?1793890749"
+  },
+  "DBRiDgJAMsM95moTzJs7M9LnkGErpbv9v6CUR1DXnUu5": {
+   "id": "debridge",
+   "symbol": "DBR",
+   "name": "deBridge",
+   "price": 0.01286557,
+   "change_24h": -2.20105,
+   "image": "https://coin-images.coingecko.com/coins/images/38019/large/DBR_icon_Color.png?1724708885"
+  },
+  "jtojtomepa8beP8AuQc6eXt5FriJwfFMwQx2v2f9mCL": {
+   "id": "jito-governance-token",
+   "symbol": "JTO",
+   "name": "Jito",
+   "price": 0.151988,
+   "change_24h": -4.97436,
+   "image": "https://coin-images.coingecko.com/coins/images/33228/large/jto.png?1701137022"
+  },
+  "XsP7xzNPvEHS1m6qfanPUGjNmdnmsLKEoNAnHjdxxyZ": {
+   "id": "microstrategy-xstock",
+   "symbol": "MSTRX",
+   "name": "MicroStrategy xStock",
+   "price": 65.88,
+   "change_24h": 0.48515,
+   "image": "https://coin-images.coingecko.com/coins/images/55631/large/Ticker_MSTR__Company_Name_MicroStrategy__size_200x200_2x.png?1746862528"
+  },
+  "XsoCS1TfEyfFhfvj8EtZ528L3CaKBDBRqRapnBbDF2W": {
+   "id": "sp500-xstock",
+   "symbol": "SPYX",
+   "name": "SP500 xStock",
+   "price": 720.71,
+   "change_24h": -0.39073,
+   "image": "https://coin-images.coingecko.com/coins/images/66695/large/Ticker_SPX__Company_Name_SP500__size_200x200_2x.png?1750266819"
+  },
+  "A7bdiYdS5GjqGFtxf17ppRHtDKPkkRqbKtR27dxvQXaS": {
+   "id": "omnibridge-bridged-zcash-solana",
+   "symbol": "ZEC",
+   "name": "OmniBridge Bridged Zcash (Solana)",
+   "price": 769.9,
+   "change_24h": 0.5339,
+   "image": "https://coin-images.coingecko.com/coins/images/70472/large/zcash.png?1762156993"
+  },
+  "Xs8S1uUs1zvS2p7iwtsG3b6fkhpvmwz4GYU3gWAmWHZ": {
+   "id": "nasdaq-xstock",
+   "symbol": "QQQX",
+   "name": "Nasdaq xStock",
+   "price": 644.48,
+   "change_24h": -0.5393,
+   "image": "https://coin-images.coingecko.com/coins/images/66696/large/QQQx.png?1750266952"
+  },
+  "vSoLxydx6akxyMD9XEcPvGYNGq6Nn66oqVb3UkGkei7": {
+   "id": "the-vault-staked-sol",
+   "symbol": "VSOL",
+   "name": "The Vault Staked SOL",
+   "price": 71.59,
+   "change_24h": 0.41505,
+   "image": "https://coin-images.coingecko.com/coins/images/37499/large/vsol.png?1714537525"
+  },
+  "7Q2afV64in6N6SeZsAAB81TJzwDoD6zpqmHkzi9Dcavn": {
+   "id": "jpool",
+   "symbol": "JSOL",
+   "name": "JPool Staked SOL",
+   "price": 83.76,
+   "change_24h": -0.30815,
+   "image": "https://coin-images.coingecko.com/coins/images/20664/large/jsol.png?1696520065"
+  },
+  "FubtUcvhSCr3VPXEcxouoQjKQ7NWTCzXyECe76B7L3f8": {
+   "id": "apollo-diversified-credit-securitize-fund",
+   "symbol": "ACRED",
+   "name": "Apollo Diversified Credit Securitize Fund",
+   "price": 1112.27,
+   "change_24h": 0.02777,
+   "image": "https://coin-images.coingecko.com/coins/images/54809/large/ACRED.png?1741801356"
+  },
+  "6eftxVbSAunVEoxUWdGhPdxg5UdsJ8Wkwy5w5YFuxouw": {
+   "id": "chiliz",
+   "symbol": "CHZ",
+   "name": "Chiliz",
+   "price": 0.00707281,
+   "change_24h": -3.56279,
+   "image": "https://coin-images.coingecko.com/coins/images/8834/large/CHZ_Token_updated.png?1696508986"
+  },
+  "Xs3oZwbHvqis4NYcf4YKWmEia2eC84wSiVrcYcTqpH8": {
+   "id": "spacex-xstocks",
+   "symbol": "SPCXX",
+   "name": "SpaceX xStock",
+   "price": 132.14,
+   "change_24h": 1.13422,
+   "image": "https://coin-images.coingecko.com/coins/images/102173688/large/SPCXx.png?1780961372"
+  },
+  "J6pQQ3FAcJQeWPPGppWRb4nM8jU3wLyYbRrLh7feMfvd": {
+   "id": "doublezero",
+   "symbol": "2Z",
+   "name": "DoubleZero",
+   "price": 0.01358152,
+   "change_24h": 3.25755,
+   "image": "https://coin-images.coingecko.com/coins/images/68339/large/Coingecko_-_PFP.png?1755694420"
+  },
+  "BeGY8KqKxboEwRbJd1q9H2K829jS4Rc5dEyNMYXCbV5p": {
+   "id": "non-playable-coin",
+   "symbol": "NPC",
+   "name": "Non-Playable Coin",
+   "price": 0.00872639,
+   "change_24h": -0.02182,
+   "image": "https://coin-images.coingecko.com/coins/images/31193/large/NPC_200x200.png?1696530021"
+  },
+  "uniBKsEV37qLRFZD7v3Z9drX6voyiCM8WcaePqeSSLc": {
+   "id": "universal-btc",
+   "symbol": "UNIBTC",
+   "name": "Universal BTC",
+   "price": 48042,
+   "change_24h": 1.20814,
+   "image": "https://coin-images.coingecko.com/coins/images/39599/large/uniBTC_200px.png?1723064455"
+  },
+  "mzeroXDoBpRVhnEXBra27qzAMdxgpWVY3DzQW7xMVJp": {
+   "id": "wrappedm-by-m0",
+   "symbol": "WM",
+   "name": "WrappedM by M0",
+   "price": 0.99933,
+   "change_24h": null,
+   "image": "https://coin-images.coingecko.com/coins/images/55070/large/wm.jpg?1743589588"
+  },
+  "SKRbvo6Gf7GondiT3BbTfuRDPqLWei4j2Qy2NPGZhW3": {
+   "id": "seeker",
+   "symbol": "SKR",
+   "name": "Seeker",
+   "price": 0.00880556,
+   "change_24h": 1.15621,
+   "image": "https://coin-images.coingecko.com/coins/images/70974/large/seeker-logo.jpg?1764922774"
+  },
+  "5aLhp9VnUEKcsdtkfsf2DUgpJfomx7GmYVny24dHUZoB": {
+   "id": "matrixdock-gold",
+   "symbol": "XAUM",
+   "name": "Matrixdock Gold",
+   "price": 3771.33,
+   "change_24h": -0.25086,
+   "image": "https://coin-images.coingecko.com/coins/images/51962/large/xaum_200px_logo_1x.png?1733560735"
+  },
+  "XsCPL9dNWBMvFtTmwcCA5v3xWPSMEBCszbQdiLLq6aN": {
+   "id": "alphabet-xstock",
+   "symbol": "GOOGLX",
+   "name": "Alphabet xStock",
+   "price": 283.49,
+   "change_24h": -2.04192,
+   "image": "https://coin-images.coingecko.com/coins/images/55610/large/Ticker_GOOG__Company_Name_Alphabet_Inc.__size_200x200_2x.png?1746858803"
+  },
+  "orcaEKTdK7LKz57vaAYr9QeNsVEPfiu6QeMU1kektZE": {
+   "id": "orca",
+   "symbol": "ORCA",
+   "name": "Orca",
+   "price": 1.039,
+   "change_24h": -3.29869,
+   "image": "https://coin-images.coingecko.com/coins/images/17547/large/Orca_Logo.png?1696517083"
+  },
+  "6xHEyem9hmkGtVq6XGCiQUGpPsHBaoYuYdFNZa5ondo": {
+   "id": "circle-internet-group-ondo-tokenized-stock",
+   "symbol": "CRCLON",
+   "name": "Circle Internet Group (Ondo Tokenized Stock)",
+   "price": 47.27,
+   "change_24h": 2.16139,
+   "image": "https://coin-images.coingecko.com/coins/images/68595/large/crclon_160x160.png?1756129889"
+  },
+  "dog1viwbb2vWDpER5FrJ4YFG6gq6XuyFohUe9TXN65u": {
+   "id": "dog-go-to-the-moon-rune",
+   "symbol": "DOG",
+   "name": "Dog (Bitcoin)",
+   "price": 0.00062684,
+   "change_24h": 3.14755,
+   "image": "https://coin-images.coingecko.com/coins/images/37352/large/DOGGOTOTHEMOON.png?1714096969"
+  },
+  "BRZbFNQDcWLfcdHmAkqEVnLHCAWKTRf6eHyEaWdZp3JN": {
+   "id": "brz",
+   "symbol": "BRZ",
+   "name": "Brazilian Digital",
+   "price": 0.174322,
+   "change_24h": 0.01576,
+   "image": "https://coin-images.coingecko.com/coins/images/8472/large/MicrosoftTeams-image_%286%29.png?1696508657"
+  },
+  "34mJztT9am2jybSukvjNqRjgJBZqHJsHnivArx1P4xy1": {
+   "id": "vaneck-treasury-fund",
+   "symbol": "VBILL",
+   "name": "VanEck Treasury Fund",
+   "price": 1.0,
+   "change_24h": 0.0,
+   "image": "https://coin-images.coingecko.com/coins/images/56023/large/vbill_200.png?1748092620"
+  },
+  "CqW2pd6dCPG9xKZfAsTovzDsMmAGKJSDBNcwM96ondo": {
+   "id": "ishares-core-s-p-500-etf-ondo-tokenized-etf",
+   "symbol": "IVVON",
+   "name": "iShares Core S&P 500 ETF (Ondo Tokenized ETF)",
+   "price": 730.04,
+   "change_24h": -0.43377,
+   "image": "https://coin-images.coingecko.com/coins/images/68650/large/ivvon_160x160.png?1756156270"
+  },
+  "eEUiUs4JWYZrp72djAGF1A8PhpR6rHphGeGN7GbVLp6": {
+   "id": "gala",
+   "symbol": "GALA",
+   "name": "GALA",
+   "price": 0.00114784,
+   "change_24h": -6.01948,
+   "image": "https://coin-images.coingecko.com/coins/images/12493/large/GALA_token_image_-_200PNG.png?1709725869"
+  },
+  "Bybit2vBJGhPF52GBdNaQfUJ6ZpThSgHBobjWZpLPb4B": {
+   "id": "bybit-staked-sol",
+   "symbol": "BBSOL",
+   "name": "Bybit Staked SOL",
+   "price": 71.42,
+   "change_24h": 0.31729,
+   "image": "https://coin-images.coingecko.com/coins/images/40095/large/400x400.png?1725628094"
+  },
+  "XsDoVfqeBukxuZHWhdvWHBhgEHjGNst4MLodqsJHzoB": {
+   "id": "tesla-xstock",
+   "symbol": "TSLAX",
+   "name": "Tesla xStock",
+   "price": 357.4,
+   "change_24h": -0.94431,
+   "image": "https://coin-images.coingecko.com/coins/images/55638/large/Ticker_TSLA__Company_Name_Tesla_Inc.__size_200x200_2x.png?1746863299"
+  },
+  "GAehkgN1ZDNvavX81FmzCcwRnzekKMkSyUNq8WkMsjX1": {
+   "id": "swop-2",
+   "symbol": "SWOP",
+   "name": "Swop",
+   "price": 0.00572107,
+   "change_24h": null,
+   "image": "https://coin-images.coingecko.com/coins/images/66773/large/Group_1000007182_copy.png?1750487480"
+  },
+  "9BB6NFEcjBCtnNLFko2FqVQBq8HHM13kCyYcdQbgpump": {
+   "id": "fartcoin",
+   "symbol": "FARTCOIN",
+   "name": "Fartcoin",
+   "price": 0.057132,
+   "change_24h": -4.17644,
+   "image": "https://coin-images.coingecko.com/coins/images/50891/large/fart.jpg?1729503972"
+  },
+  "Dm5BxyMetG3Aq5PaG1BrG7rBYqEMtnkjvPNMExfacVk7": {
+   "id": "aethir",
+   "symbol": "ATH",
+   "name": "Aethir",
+   "price": 0.0027858,
+   "change_24h": -5.33693,
+   "image": "https://coin-images.coingecko.com/coins/images/36179/large/logogram_circle_dark_green_vb_green_%281%29.png?1718232706"
+  },
+  "8f62NyJGo7He5uWeveTA2JJQf4xzf8aqxkmzxRQ3mxfU": {
+   "id": "fight-2",
+   "symbol": "FIGHT",
+   "name": "FIGHT",
+   "price": 0.02695282,
+   "change_24h": 5.471,
+   "image": "https://coin-images.coingecko.com/coins/images/70650/large/FIGHT_Token_Icon_200x200.png?1762972217"
+  },
+  "2FPyTwcZLUg1MDrwsyoP4D6s1tM7hAkHYRjkNb5w6Pxk": {
+   "id": "wrapped-ethereum-sollet",
+   "symbol": "SOETH",
+   "name": "Wrapped Ethereum (Sollet)",
+   "price": 112.71,
+   "change_24h": -2.46239,
+   "image": "https://coin-images.coingecko.com/coins/images/24918/large/6250754.png?1696524074"
+  },
+  "PEAQjk7SRS6rXHVFFmpRr7zrC4g5ZuEebpwTxvaLr3b": {
+   "id": "peaq-2",
+   "symbol": "PEAQ",
+   "name": "peaq",
+   "price": 0.02055272,
+   "change_24h": -5.64765,
+   "image": "https://coin-images.coingecko.com/coins/images/51415/large/peaq-token-brand-icon_%281%29.png?1731122664"
+  },
+  "J6MZ299GjaeEXMk7easK9NkpiRHKsmxnQDr2ZqiqVYUL": {
+   "id": "infinity-gaming",
+   "symbol": "$INF8",
+   "name": "Infinity Gaming",
+   "price": 0.269978,
+   "change_24h": 0.66584,
+   "image": "https://coin-images.coingecko.com/coins/images/102178832/large/_INF8_LOGO.png?1790443604"
+  },
+  "98sMhvDwXj1RQi5c5Mndm3vPe9cBqPrbLaufMXFNMh5g": {
+   "id": "wormhole-bridged-hype",
+   "symbol": "HYPE",
+   "name": "Wormhole Bridged HYPE",
+   "price": 61.53,
+   "change_24h": 2.94466,
+   "image": "https://coin-images.coingecko.com/coins/images/68481/large/hype.png?1755878697"
+  },
+  "bSo13r4TkiE4KumL71LsHTPpL2euBYLFx6h9HP3piy1": {
+   "id": "blazestake-staked-sol",
+   "symbol": "BSOL",
+   "name": "BlazeStake Staked SOL",
+   "price": 80.38,
+   "change_24h": 0.4358,
+   "image": "https://coin-images.coingecko.com/coins/images/26636/large/blazesolana.png?1696525709"
+  },
+  "9PR7nCP9DpcUotnDPVLUBUZKu5WAYkwrCUx9wDnSpump": {
+   "id": "comedian",
+   "symbol": "BAN",
+   "name": "Comedian",
+   "price": 0.052205,
+   "change_24h": 34.65383,
+   "image": "https://coin-images.coingecko.com/coins/images/51100/large/ban.jpg?1730085215"
+  },
+  "9rX4yuAirQkm5JC26v3oSfGencsxwjB8kkmgf2dwWe9N": {
+   "id": "blackrock-daily-reinvestment-stablecoin-reserve-vehicle",
+   "symbol": "BRSRV",
+   "name": "BlackRock Daily Reinvestment Stablecoin Reserve Vehicle",
+   "price": 1.0,
+   "change_24h": 0.0,
+   "image": "https://coin-images.coingecko.com/coins/images/102175222/large/brsrv_logo.png?1785776164"
+  },
+  "85VBFQZC9TZkfaptBWjvUw7YbZjy52A6mjtPGjstQAmQ": {
+   "id": "wormhole",
+   "symbol": "W",
+   "name": "Wormhole",
+   "price": 0.00725687,
+   "change_24h": -1.57232,
+   "image": "https://coin-images.coingecko.com/coins/images/35087/large/W_Token_%283%29.png?1758122686"
+  },
+  "k18WJUULWheRkSpSquYGdNNmtuE2Vbw1hpuUi92ondo": {
+   "id": "spdr-s-p-500-etf-ondo-tokenized-etf",
+   "symbol": "SPYON",
+   "name": "SPDR S&P 500 ETF (Ondo Tokenized ETF)",
+   "price": 722.88,
+   "change_24h": -0.39103,
+   "image": "https://coin-images.coingecko.com/coins/images/68655/large/spyon_160x160.png?1756156354"
+  },
+  "7GxATsNMnaC88vdwd2t3mwrFuQwwGvmYPrUQ4D6FotXk": {
+   "id": "jl-jupusd",
+   "symbol": "JLJUPUSD",
+   "name": "Jupiter Lend JUPUSD",
+   "price": 1.052,
+   "change_24h": 0.00805,
+   "image": "https://coin-images.coingecko.com/coins/images/102171825/large/JUICED.png?1769882042"
+  },
+  "D6xWgRCSHoMEB5fqPwk3p6Stxirn5ytm2WwboSTTx4oE": {
+   "id": "capybobo",
+   "symbol": "PYBOBO",
+   "name": "Capybobo",
+   "price": 0.00032333,
+   "change_24h": -0.40033,
+   "image": "https://coin-images.coingecko.com/coins/images/70731/large/pybobo.png?1763353316"
+  },
+  "u9nmK5sQovm6ACVCQbbq8xUMpFqdPSYxdxVwXUX4sjY": {
+   "id": "ordinals",
+   "symbol": "ORDI",
+   "name": "ORDI",
+   "price": 2.23,
+   "change_24h": -2.29328,
+   "image": "https://coin-images.coingecko.com/coins/images/30162/large/ordi.png?1696529082"
+  },
+  "6GmAFSYs4gk3FDao5FzzySQpPZaWsa4rUJHacpMpUNgx": {
+   "id": "stonk-3",
+   "symbol": "STONK",
+   "name": "STONK",
+   "price": 0.05959,
+   "change_24h": 7.64962,
+   "image": "https://coin-images.coingecko.com/coins/images/102175239/large/tscmgapqpfx5j4hu8gbs3aj85s7a.?1785895603"
+  },
+  "SoLvAiHLF7LGEaiTN5KGZt1bNnraoWTi5mjcvRoDAX4": {
+   "id": "solv-protocol-solvbtc-bbn",
+   "symbol": "XSOLVBTC",
+   "name": "Solv Protocol Staked BTC",
+   "price": 48032,
+   "change_24h": null,
+   "image": "https://coin-images.coingecko.com/coins/images/39384/large/xSolvBTC.png?1744170824"
+  },
+  "METAwkXcqyXKy1AtsSgJ8JiUHwGCafnZL38n3vYmeta": {
+   "id": "meta-2-2",
+   "symbol": "META",
+   "name": "MetaDAO",
+   "price": 1.96,
+   "change_24h": 1.76985,
+   "image": "https://coin-images.coingecko.com/coins/images/68320/large/META.png?1755335883"
+  },
+  "FUAfBo2jgks6gB4Z4LfZkqSZgzNucisEHqnNebaRxM1P": {
+   "id": "melania-meme",
+   "symbol": "MELANIA",
+   "name": "Melania Meme",
+   "price": 0.04362956,
+   "change_24h": -0.81629,
+   "image": "https://coin-images.coingecko.com/coins/images/53775/large/melania-meme.png?1737329885"
+  },
+  "HrYNm6jTQ71LoFphjVKBTdAE4uja7WsmLG8VxB8ondo": {
+   "id": "invesco-qqq-etf-ondo-tokenized-etf",
+   "symbol": "QQQON",
+   "name": "Invesco QQQ ETF (Ondo Tokenized ETF)",
+   "price": 645.21,
+   "change_24h": -0.51328,
+   "image": "https://coin-images.coingecko.com/coins/images/68654/large/qqqon_160x160.png?1756156339"
+  },
+  "C1MHyoTJpRTeS9AQCyspNVu2EWAYCZwmJ1jNkEArFP1f": {
+   "id": "apecoin",
+   "symbol": "APE",
+   "name": "ApeCoin",
+   "price": 0.04199414,
+   "change_24h": -5.17398,
+   "image": "https://coin-images.coingecko.com/coins/images/24383/large/APECOIN.png?1756551529"
+  },
+  "oreoU2P8bN6jkk3jbaiVxYnG1dCXcYxwhwyK9jSybcp": {
+   "id": "ore",
+   "symbol": "ORE",
+   "name": "ORE",
+   "price": 79.1,
+   "change_24h": 10.62834,
+   "image": "https://coin-images.coingecko.com/coins/images/36854/large/IMG_7340.png?1712633659"
+  },
+  "9DPToU6fkfE49vM7LqjjtK6BFfKKuAVrQDaKAnwXSDy9": {
+   "id": "prize-protocol",
+   "symbol": "PRIZE",
+   "name": "Prize Protocol",
+   "price": 0.00067308,
+   "change_24h": 0.41769,
+   "image": "https://coin-images.coingecko.com/coins/images/102173006/large/PrizeProtocolLogoHighRes.png?1777125639"
+  },
+  "FeR8VBqNRSUD5NtXAj2n3j1dAHkZHfyDktKuLXD4pump": {
+   "id": "jelly-my-jelly",
+   "symbol": "JELLYJELLY",
+   "name": "Jelly-My-Jelly",
+   "price": 0.04142114,
+   "change_24h": -3.84681,
+   "image": "https://coin-images.coingecko.com/coins/images/54087/large/jellyjelly-logo.webp?1738218050"
+  },
+  "UNTyTuyNPhLufn4K4SMsW6BxbvfYEMgQ4qUT9orPapp": {
+   "id": "unitywallet-token",
+   "symbol": "UNT",
+   "name": "UnityWallet Token",
+   "price": 0.061466,
+   "change_24h": 1.75274,
+   "image": "https://coin-images.coingecko.com/coins/images/71637/large/unity_wallet_logo.png?1768642266"
+  },
+  "gateMurAxe4YFoUR6J63gXGKtkbTfdkMdLjZrCmThFP": {
+   "id": "gate-staked-sol",
+   "symbol": "GTSOL",
+   "name": "Gate Staked SOL",
+   "price": 64.91,
+   "change_24h": 0.41284,
+   "image": "https://coin-images.coingecko.com/coins/images/68906/large/gtsol.png?1756953520"
+  },
+  "26f12PmBk77wQV1TzLe8XKkNBvMFggbuypxdtMLzNLzz": {
+   "id": "zignaly",
+   "symbol": "ZIG",
+   "name": "ZIG Finance",
+   "price": 0.02832238,
+   "change_24h": -6.24388,
+   "image": "https://coin-images.coingecko.com/coins/images/14796/large/CoinMarketCap.png?1790219143"
+  },
+  "6UpQcMAb5xMzxc7ZfPaVMgx3KqsvKZdT5U718BzD5We2": {
+   "id": "hex-trust-wrapped-xrp",
+   "symbol": "WXRP",
+   "name": "Hex Trust Wrapped XRP",
+   "price": 0.795779,
+   "change_24h": -0.40208,
+   "image": "https://coin-images.coingecko.com/coins/images/71189/large/hex-trust-wrapped-xrp.jpg?1766224488"
+  },
+  "7dUKUopcNWW6CcU4eRxCHh1uiMh32zDrmGf6ufqhxann": {
+   "id": "baby-doge-coin",
+   "symbol": "BABYDOGE",
+   "name": "Baby Doge Coin",
+   "price": 2.14602e-10,
+   "change_24h": -1.33322,
+   "image": "https://coin-images.coingecko.com/coins/images/16125/large/babydoge.jpg?1696515731"
+  },
+  "chipCAT7vi5CZtbZsn9z7iMPXvFwyAnKz3QFu8XVuHm": {
+   "id": "chip-2",
+   "symbol": "CHIP",
+   "name": "USD.AI",
+   "price": 0.01958695,
+   "change_24h": -6.63999,
+   "image": "https://coin-images.coingecko.com/coins/images/102171777/large/CHIP_Token_Logo_Large.png?1776777444"
+  },
+  "JuprjznTrTSp2UFa3ZBUFgwdAmtZCq4MQCwysN55USD": {
+   "id": "jupusd",
+   "symbol": "JUPUSD",
+   "name": "JupUSD",
+   "price": 0.999608,
+   "change_24h": 0.04547,
+   "image": "https://coin-images.coingecko.com/coins/images/70636/large/icon.png?1767003505"
+  },
+  "y6kSRF4i9tfMMjZziPHtQE1PeUS6bWEHTzZMFgXondo": {
+   "id": "strategy-stretch-preferred-ondo-tokenized",
+   "symbol": "STRCON",
+   "name": "Strategy Stretch Preferred (Ondo Tokenized)",
+   "price": 98.23,
+   "change_24h": -0.38985,
+   "image": "https://coin-images.coingecko.com/coins/images/102173053/large/stretch.png?1777525062"
+  },
+  "CtzPWv73Sn1dMGVU3ZtLv9yWSyUAanBni19YWDaznnkn": {
+   "id": "okx-wrapped-btc",
+   "symbol": "XBTC",
+   "name": "OKX Wrapped BTC",
+   "price": 48524,
+   "change_24h": 1.35038,
+   "image": "https://coin-images.coingecko.com/coins/images/66627/large/xbtc.png?1750067602"
+  },
+  "hntyVP6YFm1Hg25TN9WGLqM12b8TQmcknKrdu1oxWux": {
+   "id": "helium",
+   "symbol": "HNT",
+   "name": "Helium",
+   "price": 0.184474,
+   "change_24h": -1.81211,
+   "image": "https://coin-images.coingecko.com/coins/images/4284/large/helium_logo_use.png?1748092589"
+  },
+  "qr13tSwtPWKTgYQqf6XM8YoT5LrbFgacpVUupfEondo": {
+   "id": "ondo-high-growth-powered-by-blackrock",
+   "symbol": "BLKGRWON",
+   "name": "Ondo High Growth Powered by BlackRock",
+   "price": 4.57,
+   "change_24h": -0.8721,
+   "image": "https://coin-images.coingecko.com/coins/images/102178496/large/blkgrwon_160x160.png?1790049822"
+  },
+  "AAeENcfHbTExuTvs4q7r9Bjax98Dg6BGX3aMph4bTLdK": {
+   "id": "rif-token",
+   "symbol": "RIF",
+   "name": "Rootstock Infrastructure Framework",
+   "price": 0.03733933,
+   "change_24h": 11.17028,
+   "image": "https://coin-images.coingecko.com/coins/images/7460/large/8befc44a46c247e8a3f7fc8abba586b1_%283%29.png?1705501867"
+  },
+  "4UbvZiomFvXDnZSz6vdHiDNiHozH2ykTEqjhhbVHiv9z": {
+   "id": "straitsx-xusd",
+   "symbol": "XUSD",
+   "name": "StraitsX XUSD",
+   "price": 1.0,
+   "change_24h": 0.01211,
+   "image": "https://coin-images.coingecko.com/coins/images/39180/large/XUSD_Logo_Full_Colour_1.png?1772634139"
+  },
+  "ARXwZkNAtzPfdcoqQiduJn8EPv9fKiDfGn2KyggyDrFs": {
+   "id": "arcium",
+   "symbol": "ARX",
+   "name": "Arcium",
+   "price": 0.17685,
+   "change_24h": 2.67863,
+   "image": "https://coin-images.coingecko.com/coins/images/54948/large/Arcium_Logomark_04_400x400_circle.png?1782278429"
+  },
+  "4Njvi3928U3figEF5tf8xvjLC5GqUN33oe4XTJNe7xXC": {
+   "id": "threshold-network-token",
+   "symbol": "T",
+   "name": "Threshold Network",
+   "price": 0.00318917,
+   "change_24h": 1.4057,
+   "image": "https://coin-images.coingecko.com/coins/images/22228/large/nFPNiSbL_400x400.jpg?1696521570"
+  },
+  "7Zhxshgt7Ft6pHFYMrHE1epWdWre7sJ1Af1GhEUnitas": {
+   "id": "unitas",
+   "symbol": "UP",
+   "name": "Unitas",
+   "price": 0.122315,
+   "change_24h": -25.17475,
+   "image": "https://coin-images.coingecko.com/coins/images/71531/large/Logo_Mark_200.png?1772722048"
+  },
+  "9ckR7pPPvyPadACDTzLwK2ZAEeUJ3qGSnzPs8bVaHrSy": {
+   "id": "usdu",
+   "symbol": "USDU",
+   "name": "USDu",
+   "price": 0.998289,
+   "change_24h": -0.01517,
+   "image": "https://coin-images.coingecko.com/coins/images/67726/large/USDu_Icon_512x512.png?1770780851"
+  },
+  "ChVzxWRmrTeSgwd3Ui3UumcN8KX7VK3WaD4KGeSKpypj": {
+   "id": "sushi",
+   "symbol": "SUSHI",
+   "name": "Sushi",
+   "price": 0.120166,
+   "change_24h": -4.51669,
+   "image": "https://coin-images.coingecko.com/coins/images/12271/large/512x512_Logo_no_chop.png?1696512101"
+  },
+  "7cBuurYDdaqxnem7KyMTci6SWhjJKroZ6NUjqH2ewEPB": {
+   "id": "mexc-staked-sol",
+   "symbol": "MXSOL",
+   "name": "MEXC Staked SOL",
+   "price": 66.04,
+   "change_24h": 0.32943,
+   "image": "https://coin-images.coingecko.com/coins/images/102175263/large/mxsol.png?1786008274"
+  },
+  "CortexFv3fRcLKTgACr7aLqckGh5eP7TP3z9JHoKqMc6": {
+   "id": "cortex-2",
+   "symbol": "CX",
+   "name": "Cortex",
+   "price": 0.02239016,
+   "change_24h": null,
+   "image": "https://coin-images.coingecko.com/coins/images/53285/large/CX_Round.png?1735994730"
+  },
+  "A1t2UviBYwyfYZDJyKY2W6Td8ritgsCriUDuNaAQN49S": {
+   "id": "bless-2",
+   "symbol": "BLESS",
+   "name": "Bless",
+   "price": 0.01808248,
+   "change_24h": 7.41253,
+   "image": "https://coin-images.coingecko.com/coins/images/69339/large/Layer_1_%284%29.png?1758523043"
+  },
+  "he1iusmfkpAdwvxLNGV8Y1iSbj4rUy6yMhEA3fotn9A": {
+   "id": "helius-staked-sol",
+   "symbol": "HSOL",
+   "name": "Helius Staked SOL",
+   "price": 72.69,
+   "change_24h": 0.60467,
+   "image": "https://coin-images.coingecko.com/coins/images/37480/large/solana.png?1714472253"
+  },
+  "gEGtLTPNQ7jcg25zTetkbmF7teoDLcrfTnQfmn2ondo": {
+   "id": "nvidia-ondo-tokenized-stock",
+   "symbol": "NVDAON",
+   "name": "NVIDIA (Ondo Tokenized Stock)",
+   "price": 128.72,
+   "change_24h": -3.46458,
+   "image": "https://coin-images.coingecko.com/coins/images/68623/large/nvdaon_160x160.png?1756130268"
+  },
+  "MangoCzJ36AjZyKwVj3VnYU4GTonjfVEnJmvvWaxLac": {
+   "id": "mango-markets",
+   "symbol": "MNGO",
+   "name": "Mango",
+   "price": 0.02855566,
+   "change_24h": -0.23559,
+   "image": "https://coin-images.coingecko.com/coins/images/14773/large/token-mango.png?1696514442"
+  },
+  "BZLbGTNCSFfoth2GYDtwr7e4imWzpR5jqcUuGEwr646K": {
+   "id": "io",
+   "symbol": "IO",
+   "name": "io.net",
+   "price": 0.068512,
+   "change_24h": -0.94737,
+   "image": "https://coin-images.coingecko.com/coins/images/37754/large/io_blackbg.png?1715446363"
+  },
+  "2Wu1g2ft7qZHfTpfzP3wLdfPeV1is4EwQ3CXBfRYAciD": {
+   "id": "gohome",
+   "symbol": "GOHOME",
+   "name": "GOHOME",
+   "price": 57.07,
+   "change_24h": 0.0528,
+   "image": "https://coin-images.coingecko.com/coins/images/54909/large/20250314_132950.png?1742455637"
+  },
+  "69RX85eQoEsnZvXGmLNjYcWgVkp9r2JjahVm99KbJETU": {
+   "id": "holoworld",
+   "symbol": "HOLO",
+   "name": "Holoworld",
+   "price": 0.03337724,
+   "change_24h": -0.04145,
+   "image": "https://coin-images.coingecko.com/coins/images/68845/large/holo.png?1756787241"
+  },
+  "61V8vBaqAGMpgDQi4JcAwo1dmBGHsyhzodcPqnEVpump": {
+   "id": "ai-rig-complex",
+   "symbol": "ARC",
+   "name": "AI Rig Complex",
+   "price": 0.02873939,
+   "change_24h": -7.84455,
+   "image": "https://coin-images.coingecko.com/coins/images/52701/large/u312bPNA_400x400.jpg?1734044765"
+  },
+  "ukHH6c7mMyiWCf1b9pnWe25TSpkDDt3H5pQZgZ74J82": {
+   "id": "book-of-meme",
+   "symbol": "BOME",
+   "name": "BOOK OF MEME",
+   "price": 0.00041544,
+   "change_24h": -6.0158,
+   "image": "https://coin-images.coingecko.com/coins/images/36071/large/bome.png?1710407255"
+  },
+  "BgwQjVNMWvt2d8CN51CsbniwRWyZ9H9HfHkEsvikeVuZ": {
+   "id": "deapcoin",
+   "symbol": "DEP",
+   "name": "DEAPCOIN",
+   "price": 0.00095203,
+   "change_24h": 0.38477,
+   "image": "https://coin-images.coingecko.com/coins/images/10970/large/DEAPcoin_01.png?1696510917"
+  },
+  "nosXBVoaCTtYdLvKY6Csb4AC8JCdQKKAaWYtx2ZMoo7": {
+   "id": "nosana",
+   "symbol": "NOS",
+   "name": "Nosana",
+   "price": 0.274357,
+   "change_24h": -1.5113,
+   "image": "https://coin-images.coingecko.com/coins/images/22553/large/POfb_I4u_400x400.jpg?1696521873"
+  },
+  "BwB3tNH92jKw6naNGDYDbDwRo8bvYxZVvZjRZRcoWR2h": {
+   "id": "obligate-trade-finance-yield",
+   "symbol": "OTFY",
+   "name": "Obligate Trade Finance Yield",
+   "price": 1.033,
+   "change_24h": null,
+   "image": "https://coin-images.coingecko.com/coins/images/102175387/large/otfy_logo_small_%281%29.png?1786211597"
+  },
+  "bioJ9JTqW62MLz7UKHU69gtKhPpGi1BQhccj2kmSvUJ": {
+   "id": "bio-protocol",
+   "symbol": "BIO",
+   "name": "Bio Protocol",
+   "price": 0.01217879,
+   "change_24h": -2.26436,
+   "image": "https://coin-images.coingecko.com/coins/images/53022/large/bio.jpg?1735011002"
+  },
+  "ED5nyyWEzpPPiWimP8vYm7sD7TD3LAt3Q3gRTWHzPJBY": {
+   "id": "moo-deng",
+   "symbol": "MOODENG",
+   "name": "Moo Deng",
+   "price": 0.02633292,
+   "change_24h": -3.64511,
+   "image": "https://coin-images.coingecko.com/coins/images/50264/large/MOODENG.jpg?1726726975"
+  },
+  "2zMqyX4AYCk6mgy5UZ2S7zUaLxwERhK5WjqDzkPPbSpW": {
+   "id": "tokenised-gbp",
+   "symbol": "TGBP",
+   "name": "Tokenised GBP",
+   "price": 1.3,
+   "change_24h": 0.08444,
+   "image": "https://coin-images.coingecko.com/coins/images/70647/large/tgbp-square.png?1762953800"
+  },
+  "XsYzw7XHj8K2WHeoeNQVyevMmzjzXfcJ8tQ4FmdN1DL": {
+   "id": "anthropic-xstock",
+   "symbol": "ANTX",
+   "name": "Anthropic xStock",
+   "price": 115.48,
+   "change_24h": -0.62854,
+   "image": "https://coin-images.coingecko.com/coins/images/102180104/large/ANTx.png?1793861573"
+  },
+  "Ho5fkxk9uqUuVN5kt7TUFacduWCpKPAuYkM9HD3KAXA2": {
+   "id": "nyc-token",
+   "symbol": "NYC",
+   "name": "NYC",
+   "price": 0.0846,
+   "change_24h": null,
+   "image": "https://coin-images.coingecko.com/coins/images/71543/large/nyc_400x400.jpg?1768293202"
+  },
+  "5VzwKkvynPJzcgwhBe7ESEyNgqMbo15yBu7Sehssd9ED": {
+   "id": "securitize-corp",
+   "symbol": "SECZ",
+   "name": "Securitize",
+   "price": 6.19,
+   "change_24h": 7.09343,
+   "image": "https://coin-images.coingecko.com/coins/images/102174282/large/secz_logo.png?1782923675"
+  },
+  "CLoUDKc4Ane7HeQcPpE3YHnznRxhMimJ4MyaUqyHFzAu": {
+   "id": "sanctum-2",
+   "symbol": "SANC",
+   "name": "Sanctum",
+   "price": 0.050951,
+   "change_24h": 3.53041,
+   "image": "https://coin-images.coingecko.com/coins/images/38485/large/CLOUD_128x128.png?1721331750"
+  },
+  "HjrN6ChZK2QRL6hMXayjGPLFvxhgjwKEy135VRjondo": {
+   "id": "ishares-0-3-month-treasury-bond-etf-ondo-tokenized-etf",
+   "symbol": "SGOVON",
+   "name": "iShares 0-3 Month Treasury Bond ETF (Ondo Tokenized ETF)",
+   "price": 102.93,
+   "change_24h": -0.22727,
+   "image": "https://coin-images.coingecko.com/coins/images/71432/large/sgovon_160x160.png?1767882893"
+  },
+  "KeGv7bsfR4MheC1CkmnAVceoApjrkvBhHYjWb67ondo": {
+   "id": "tesla-ondo-tokenized-stock",
+   "symbol": "TSLAON",
+   "name": "Tesla (Ondo Tokenized Stock)",
+   "price": 356.88,
+   "change_24h": -1.11673,
+   "image": "https://coin-images.coingecko.com/coins/images/68628/large/tslaon_160x160.png?1756130306"
+  },
+  "7GCihgDB8fe6KNjn2MYtkzZcRjQy3t9GHdC8uHYmW2hr": {
+   "id": "popcat",
+   "symbol": "POPCAT",
+   "name": "Popcat",
+   "price": 0.02485384,
+   "change_24h": -0.1599,
+   "image": "https://coin-images.coingecko.com/coins/images/33760/large/image.jpg?1702964227"
+  },
+  "XshPgPdXFRWB8tP1j82rebb2Q9rPgGX37RuqzohmArM": {
+   "id": "intel-xstock",
+   "symbol": "INTCX",
+   "name": "Intel xStock",
+   "price": 54.19,
+   "change_24h": -4.73791,
+   "image": "https://coin-images.coingecko.com/coins/images/55615/large/Ticker_INTC__Company_Name_Intel_Corp__size_200x200_2x.png?1746858925"
+  },
+  "2qEHjDLDLbuBgRYvsxhc5D6uDWAivNFZGan56P1tpump": {
+   "id": "peanut-the-squirrel",
+   "symbol": "PNUT",
+   "name": "Peanut the Squirrel",
+   "price": 0.02380977,
+   "change_24h": -3.43065,
+   "image": "https://coin-images.coingecko.com/coins/images/51301/large/Peanut_the_Squirrel.png?1734941241"
+  },
+  "8x5VqbHA8D7NkD52uNuS5nnt3PwA8pLD34ymskeSo2Wn": {
+   "id": "zerebro",
+   "symbol": "ZEREBRO",
+   "name": "Zerebro",
+   "price": 0.02298235,
+   "change_24h": -1.03768,
+   "image": "https://coin-images.coingecko.com/coins/images/51289/large/zerebro_2.png?1730588883"
+  },
+  "bbahNA5vT9WJeYft8tALrH1LXWffjwqVoUbqYa1ondo": {
+   "id": "alphabet-class-a-ondo-tokenized-stock",
+   "symbol": "GOOGLON",
+   "name": "Alphabet Class A (Ondo Tokenized Stock)",
+   "price": 282.88,
+   "change_24h": -2.1047,
+   "image": "https://coin-images.coingecko.com/coins/images/68606/large/googlon_160x160.png?1756130033"
+  },
+  "MEW1gQWJ3nEXg2qgERiKu7FAFj79PHvQVREQUzScPP5": {
+   "id": "cat-in-a-dogs-world",
+   "symbol": "MEW",
+   "name": "cat in a dogs world",
+   "price": 0.00025692,
+   "change_24h": -1.76297,
+   "image": "https://coin-images.coingecko.com/coins/images/36440/large/MEW.png?1711442286"
+  },
+  "vQoYWru2pbUdcVkUrRH74ktQDJgVjRcDvsoDbUzM5n9": {
+   "id": "rekt-4",
+   "symbol": "REKT",
+   "name": "Rekt",
+   "price": 5.3715e-08,
+   "change_24h": -3.074,
+   "image": "https://coin-images.coingecko.com/coins/images/51727/large/rektcion_trans_200px.png?1731910587"
+  },
+  "Fz9edBpaURPPzpKVRR1A8PENYDEgHqwx5D5th28ondo": {
+   "id": "micron-technology-ondo-tokenized-stock",
+   "symbol": "MUON",
+   "name": "Micron Technology (Ondo Tokenized Stock)",
+   "price": 650.66,
+   "change_24h": -6.51354,
+   "image": "https://coin-images.coingecko.com/coins/images/68574/large/muon_160x160.png?1756106401"
+  },
+  "HVbpJAQGNpkgBaYBZQBR1t7yFdvaYVp2vCQQfKKEN4tM": {
+   "id": "paxos-standard",
+   "symbol": "USDP",
+   "name": "Pax Dollar",
+   "price": 0.996585,
+   "change_24h": -0.00617,
+   "image": "https://coin-images.coingecko.com/coins/images/6013/large/Pax_Dollar.png?1696506427"
+  },
+  "7kN5FQMD8ja4bzysEgc5FXmryKd6gCgjiWnhksjHCFb3": {
+   "id": "loaded-lions",
+   "symbol": "LION",
+   "name": "Loaded Lions",
+   "price": 0.00071434,
+   "change_24h": -1.71854,
+   "image": "https://coin-images.coingecko.com/coins/images/54686/large/_LION_Token_Artwork.png?1741015702"
+  },
+  "8jo8yuaQj2t48rKKUy5V7txxVihDo1Ayb2HvuBwSisS3": {
+   "id": "openai-republic-pre-ipo",
+   "symbol": "PREOPAI",
+   "name": "OpenAI (Republic Pre-IPO)",
+   "price": 735.12,
+   "change_24h": 4.14442,
+   "image": "https://coin-images.coingecko.com/coins/images/102173503/large/preopaireal.png?1779848125"
+  },
+  "HNg5PYJmtqcmzXrv6S9zP1CDKk5BgDuyFBxbvNApump": {
+   "id": "alchemist-ai",
+   "symbol": "ALCH",
+   "name": "Alchemist AI",
+   "price": 0.02133518,
+   "change_24h": -2.77947,
+   "image": "https://coin-images.coingecko.com/coins/images/52302/large/small-logo.png?1733053544"
+  },
+  "iy11ytbSGcUnrjE6Lfv78TFqxKyUESfku1FugS9ondo": {
+   "id": "ishares-silver-trust-ondo-tokenized-stock",
+   "symbol": "SLVON",
+   "name": "iShares Silver Trust (Ondo Tokenized Stock)",
+   "price": 40.72,
+   "change_24h": -1.00149,
+   "image": "https://coin-images.coingecko.com/coins/images/68651/large/slvon_160x160.png?1756156286"
+  },
+  "HVWf8JmLoHs99Lw8Psf3fyqAtA4crWxCPkrmSdNjhNH3": {
+   "id": "usdpt-western-union",
+   "symbol": "USDPT",
+   "name": "USDPT | Western Union",
+   "price": 1.0,
+   "change_24h": 0.11543,
+   "image": "https://coin-images.coingecko.com/coins/images/102172055/large/USDPT_Pangram_circle_%28color%29.png?1771331076"
+  },
+  "HnGCbLLonRzNRAFHqv5AbvZ4FixMkUQztE2egh4sAmqZ": {
+   "id": "zylo-ecosystem",
+   "symbol": "ZYLO",
+   "name": "Zylo Ecosystem",
+   "price": 0.02440788,
+   "change_24h": -0.64679,
+   "image": "https://coin-images.coingecko.com/coins/images/102174226/large/1000489906.png?1782576108"
+  },
+  "Xswbpc8UqU6e1j9QZEWCjBMjyvz4twqD7PCy6j2e7jj": {
+   "id": "sandisk-corporation-xstock",
+   "symbol": "SNDKX",
+   "name": "Sandisk Corporation xStock",
+   "price": 85.35,
+   "change_24h": -6.92618,
+   "image": "https://coin-images.coingecko.com/coins/images/102172849/large/sndkx.png?1776231942"
+  },
+  "pvC4ogQRN4QtVwEVEB4gW1WADLCFkcTNuxvYVixondo": {
+   "id": "ondo-magnificent-7-and-crypto-portfolio",
+   "symbol": "MAG7XON",
+   "name": "Ondo Magnificent 7 and Crypto Portfolio",
+   "price": 4.58,
+   "change_24h": -0.02597,
+   "image": "https://coin-images.coingecko.com/coins/images/102178490/large/mag7xon_160x160.png?1789709376"
+  },
+  "Ce2gx9KGXJ6C9Mp5b5x1sn9Mg87JwEbrQby4Zqo3pump": {
+   "id": "neet",
+   "symbol": "NEET",
+   "name": "Not in Employment, Education, or Training",
+   "price": 0.02003638,
+   "change_24h": 2.3248,
+   "image": "https://coin-images.coingecko.com/coins/images/55411/large/neet.jpg?1745850587"
+  },
+  "5UUH9RTDiSpq6HKS6bp4NdU9PNJpXRXuiw6ShBTBhgH2": {
+   "id": "troll-2",
+   "symbol": "TROLL",
+   "name": "TROLL",
+   "price": 0.02003504,
+   "change_24h": -1.45914,
+   "image": "https://coin-images.coingecko.com/coins/images/55282/large/Untitled_design.png?1777015928"
+  },
+  "6LX8BhMQ4Sy2otmAWj7Y5sKd9YTVVUgfMsBzT6B9W7ct": {
+   "id": "frax-share",
+   "symbol": "FRAX",
+   "name": "Frax (prev. FXS)",
+   "price": 0.171538,
+   "change_24h": 1.00143,
+   "image": "https://coin-images.coingecko.com/coins/images/13423/large/FRAX_icon.png?1768982703"
+  },
+  "KaSLSWByKy6b9FrCYXPEJoHmLpuFZtTCJk1F1Z9ondo": {
+   "id": "ishares-20-year-treasury-bond-etf-ondo-tokenized-etf",
+   "symbol": "TLTON",
+   "name": "iShares 20+ Year Treasury Bond ETF (Ondo Tokenized ETF)",
+   "price": 85.27,
+   "change_24h": 0.2179,
+   "image": "https://coin-images.coingecko.com/coins/images/68647/large/tlton_160x160.png?1756156198"
+  },
+  "DBAzBUXaLj1qANCseUPZz4sp9F8d2sc78C4vKjhbTGMA": {
+   "id": "stable-coin-2",
+   "symbol": "SBC",
+   "name": "Stable Coin",
+   "price": 1.0,
+   "change_24h": 0.08116,
+   "image": "https://coin-images.coingecko.com/coins/images/68416/large/sbc-mark.png?1755691990"
+  },
+  "METAewgxyPbgwsseH8T16a39CQ5VyVxZi9zXiDPY18m": {
+   "id": "metaplex",
+   "symbol": "MPLX",
+   "name": "Metaplex",
+   "price": 0.03958754,
+   "change_24h": -2.4163,
+   "image": "https://coin-images.coingecko.com/coins/images/27344/large/mplx.png?1696526391"
+  },
+  "EuTtCw35R3BJnTmXCREctjCU9XTkZXsQjqnoNg7NwdnZ": {
+   "id": "neuberger-securitize-high-income-tokenized-fund",
+   "symbol": "HINC",
+   "name": "Neuberger Securitize High Income Tokenized Fund",
+   "price": 979.12,
+   "change_24h": 0.00813,
+   "image": "https://coin-images.coingecko.com/coins/images/102175595/large/hinc.png?1787066199"
+  },
+  "Dz8VutERqbHR2aFL5A3s1Ky4dG1unJT1jUFXXPaY9ytX": {
+   "id": "woo-network",
+   "symbol": "WOO",
+   "name": "WOO",
+   "price": 0.00991582,
+   "change_24h": 10.98536,
+   "image": "https://coin-images.coingecko.com/coins/images/12921/large/WOO_token_transparent_200x200.png?1792544663"
+  },
+  "bdh3njeo19d2TBLAKTGvCWdSoArfVw8uZBAJHY4ondo": {
+   "id": "hims-hers-health-ondo-tokenized-stock",
+   "symbol": "HIMSON",
+   "name": "Hims & Hers Health (Ondo Tokenized Stock)",
+   "price": 14.1,
+   "change_24h": -3.15865,
+   "image": "https://coin-images.coingecko.com/coins/images/68553/large/himson_160x160.png?1756105686"
+  },
+  "MEFNBXixkEbait3xn9bkm8WsJzXtVsaJEn4c8Sam21u": {
+   "id": "magic-eden",
+   "symbol": "ME",
+   "name": "Magic Eden",
+   "price": 0.02789689,
+   "change_24h": -5.57623,
+   "image": "https://coin-images.coingecko.com/coins/images/39850/large/_ME_Profile_Dark_2x.png?1734013082"
+  },
+  "Az9eyxEaiZD9AX4j5nP19Cm79eyfNriTuddMSQmLNEBm": {
+   "id": "cad-digital",
+   "symbol": "CADD",
+   "name": "CAD Digital",
+   "price": 0.701202,
+   "change_24h": -0.0677,
+   "image": "https://coin-images.coingecko.com/coins/images/102173086/large/CADD_logo.png?1786535707"
+  },
+  "G7vQWurMkMMm2dU3iZpXYFTHT9Biio4F4gZCrwFpKNwG": {
+   "id": "moonbirds",
+   "symbol": "BIRB",
+   "name": "Moonbirds",
+   "price": 0.059573,
+   "change_24h": 1.49152,
+   "image": "https://coin-images.coingecko.com/coins/images/69732/large/birb-logo.jpg?1759413928"
+  },
+  "wzAyQTorWyoVXuJKj2x8EqKEGJpS13z6EWE9z5Aondo": {
+   "id": "spacex-ondo-tokenized-stock",
+   "symbol": "SPCXON",
+   "name": "SpaceX (Ondo Tokenized Stock)",
+   "price": 132.24,
+   "change_24h": 1.29007,
+   "image": "https://coin-images.coingecko.com/coins/images/102173730/large/spcxon.png?1781148349"
+  },
+  "CPcYDPoNoD42Yqvv2kKfB93RqL73vxnXEoRRgqqondo": {
+   "id": "ondo-ai-leaders-portfolio",
+   "symbol": "BRAINON",
+   "name": "Ondo AI Leaders Portfolio",
+   "price": 3.79,
+   "change_24h": -1.92108,
+   "image": "https://coin-images.coingecko.com/coins/images/102178491/large/brainon_160x160.png?1789709616"
+  },
+  "C9J9vZ8N79GzzxFoRkPWCkGtMKU8akg4FhUk4r9ondo": {
+   "id": "ishares-core-msci-eafe-etf-ondo-tokenized-etf",
+   "symbol": "IEFAON",
+   "name": "iShares Core MSCI EAFE ETF (Ondo Tokenized ETF)",
+   "price": 95.85,
+   "change_24h": -0.78858,
+   "image": "https://coin-images.coingecko.com/coins/images/68558/large/iefaon_160x160.png?1756105856"
+  },
+  "AAASV2sCaykNGdEQzJ1mMVNfJMsgEtR7PJaqrCuk4bq6": {
+   "id": "defi-janus-henderson-anemoy-aaa-clo-fund",
+   "symbol": "DEJAAA",
+   "name": "DeFi Janus Henderson Anemoy AAA CLO Fund",
+   "price": 1.059,
+   "change_24h": 0.02069,
+   "image": "https://coin-images.coingecko.com/coins/images/102172528/large/deJAAA.png?1773764620"
+  },
+  "CREDBHvVqREBCAxMihzr8D1nepHMr2gmQoZWpmgGmeta": {
+   "id": "credible-finance",
+   "symbol": "CRED",
+   "name": "Credible Finance",
+   "price": 0.710282,
+   "change_24h": 1.52897,
+   "image": "https://coin-images.coingecko.com/coins/images/102174637/large/credible-finance.png?1784316427"
+  },
+  "FMQjDvT1GztVxdvYgMBEde4L54fftFGx9m5GmbqeJGM5": {
+   "id": "portal-2",
+   "symbol": "PORTAL",
+   "name": "Portal",
+   "price": 0.01783628,
+   "change_24h": 45.95844,
+   "image": "https://coin-images.coingecko.com/coins/images/35436/large/portal.jpeg?1708590254"
+  },
+  "AFJtnuqGMaj5jAo6Pwxo28r1f7XAXXTSA8q3rG3q8b4A": {
+   "id": "carv",
+   "symbol": "CARV",
+   "name": "CARV",
+   "price": 0.02129188,
+   "change_24h": -1.27552,
+   "image": "https://coin-images.coingecko.com/coins/images/37689/large/CARV_%281%29.png?1728418485"
+  },
+  "GbbesPbaYh5uiAZSYNXTc7w9jty1rpg3P9L4JeN4LkKc": {
+   "id": "solana-bridged-trx-solana",
+   "symbol": "TRX",
+   "name": "Solana Bridged TRX (Solana)",
+   "price": 0.317321,
+   "change_24h": 0.01272,
+   "image": "https://coin-images.coingecko.com/coins/images/69465/large/trx.png?1758696580"
+  },
+  "DEW9dSN6QpWyNthphCpMmAbZP1Q4cEKR9xQXAri98WDP": {
+   "id": "super-inu-2",
+   "symbol": "SI",
+   "name": "Super Inu",
+   "price": 0.01584643,
+   "change_24h": -2.33308,
+   "image": "https://coin-images.coingecko.com/coins/images/102178943/large/q628w8jis4oj4kojo982rwo68rje.?1790746669"
+  },
+  "5YMkXAYccHSGnHn9nob9xEvv6Pvka9DZWH7nTbotTu9E": {
+   "id": "hylo-usd",
+   "symbol": "HYUSD",
+   "name": "Hylo USD",
+   "price": 0.999452,
+   "change_24h": 0.06865,
+   "image": "https://coin-images.coingecko.com/coins/images/69284/large/hyusd.png?1758096429"
+  },
+  "J3umBWqhSjd13sag1E1aUojViWvPYA5dFNyqpKuX3WXj": {
+   "id": "home",
+   "symbol": "HOME",
+   "name": "HOME",
+   "price": 0.00352677,
+   "change_24h": 6.16322,
+   "image": "https://coin-images.coingecko.com/coins/images/54873/large/defi-app.png?1742235743"
+  },
+  "euro5sNHrZC2wu2RoLvy6xxoVMc3Qnd1vjxoWf4MftA": {
+   "id": "schuman-europ",
+   "symbol": "EUROP",
+   "name": "EUR\u00d8P",
+   "price": 1.086,
+   "change_24h": 0.01603,
+   "image": "https://coin-images.coingecko.com/coins/images/52132/large/europ-coin-rgb%281%29.png?1792638468"
+  },
+  "HcRLc9VDgjLeK154xDawfb1dmVJ98DoSqcwTHGqiDeJR": {
+   "id": "anonymous-cat",
+   "symbol": "ZCAT",
+   "name": "Anonymous Cat",
+   "price": 0.01573016,
+   "change_24h": -5.38548,
+   "image": "https://coin-images.coingecko.com/coins/images/102176753/large/zcat.webp?1788637007"
+  },
+  "71S9cppWipeUEQDFngYwxjoxB6Sz1MUqX72byLsVYJqy": {
+   "id": "xsgd",
+   "symbol": "XSGD",
+   "name": "XSGD",
+   "price": 0.77224,
+   "change_24h": -0.10223,
+   "image": "https://coin-images.coingecko.com/coins/images/12832/large/XSGD_Logo_Full_Colour_1.png?1772634156"
+  },
+  "5Kz7Xs8iWvEZFBsyAVDVKgEzNc8KTFxE7eX2Q9jondo": {
+   "id": "anthropic-ondo-tokenized-stock",
+   "symbol": "ANTON",
+   "name": "Anthropic (Ondo Tokenized Stock)",
+   "price": 115.48,
+   "change_24h": -0.78457,
+   "image": "https://coin-images.coingecko.com/coins/images/102180295/large/anton_160x160.png?1794897940"
+  },
+  "9gaCDFUN1Kvz1YfocbcowtzZq8PCebdfgT5AmJz5yEVY": {
+   "id": "tree-capital",
+   "symbol": "TREE",
+   "name": "Tree",
+   "price": 0.164211,
+   "change_24h": 0.28609,
+   "image": "https://coin-images.coingecko.com/coins/images/33727/large/circle_green.png?1709894067"
+  },
+  "FSz4ouiqXpHuGPcpacZfTzbMjScoj5FfzHkiyu2ondo": {
+   "id": "microstrategy-ondo-tokenized-stock",
+   "symbol": "MSTRON",
+   "name": "MicroStrategy (Ondo Tokenized Stock)",
+   "price": 65.85,
+   "change_24h": 0.68728,
+   "image": "https://coin-images.coingecko.com/coins/images/68530/large/mstron_160x160.png?1756100941"
+  },
+  "6aqQf9dsYAUwyW3jRawBBxZ1oy8ehmBYb519MhjV2eab": {
+   "id": "silencio",
+   "symbol": "SLC",
+   "name": "Silencio",
+   "price": 0.00040966,
+   "change_24h": 9.53433,
+   "image": "https://coin-images.coingecko.com/coins/images/53710/large/Logo_Silencio_black_128x128_%281%29.png?1758264368"
+  },
+  "2j5SaS7xy776qCBpyPQbZjyQSAtKiFgrwjfErthnW2ZM": {
+   "id": "claudia-2",
+   "symbol": "CLAUDIA",
+   "name": "Claudia",
+   "price": 0.01543566,
+   "change_24h": 20.40218,
+   "image": "https://coin-images.coingecko.com/coins/images/102179377/large/claudia.png?1795766808"
+  },
+  "mtQ5jWgCqrgBiSut29b4HV19RkMBGA6vidwTMqhNmyy": {
+   "id": "qkacoin",
+   "symbol": "QKA",
+   "name": "Qkacoin",
+   "price": 0.459694,
+   "change_24h": -0.02638,
+   "image": "https://coin-images.coingecko.com/coins/images/54741/large/qkacoin-logo.png?1741324701"
+  },
+  "13qTjKx53y6LKGGStiKeieGbnVx3fx1bbwopKFb3ondo": {
+   "id": "ishares-core-us-aggregate-bond-etf-ondo-tokenized-etf",
+   "symbol": "AGGON",
+   "name": "iShares Core US Aggregate Bond ETF (Ondo Tokenized ETF)",
+   "price": 95.61,
+   "change_24h": 0.17108,
+   "image": "https://coin-images.coingecko.com/coins/images/68561/large/aggon_160x160.png?1756105956"
+  },
+  "STARqri3xhy6Pyv1EpgdjkPDVcs9FncKcaEP6527krs": {
+   "id": "starpower",
+   "symbol": "STAR",
+   "name": "Starpower",
+   "price": 0.03533782,
+   "change_24h": 12.02159,
+   "image": "https://coin-images.coingecko.com/coins/images/102173394/large/starpower.png?1779343117"
+  },
+  "9HCRyuqrFDt1kUrwuUF7xjb2eqCgFmC5433MjqJ3STRX": {
+   "id": "strikecoin",
+   "symbol": "STRX",
+   "name": "StrikeX",
+   "price": 0.01606024,
+   "change_24h": -14.17186,
+   "image": "https://coin-images.coingecko.com/coins/images/15839/large/StrikeX-Icon-200px.png?1696515456"
+  },
+  "EWhqwYvieNsYCbn5Mb71ZopXYqiMvHmSfV2dUYNpdv2M": {
+   "id": "croatian-ff-fan-token",
+   "symbol": "VATRENI",
+   "name": "Croatian Football Federation Token",
+   "price": 0.855717,
+   "change_24h": 0.4294,
+   "image": "https://coin-images.coingecko.com/coins/images/28295/large/VATRENI_token_logo_-_64x64.png?1758523237"
+  },
+  "SPCXxcqXj6e5dJDVNovHN8744zkbhM2bYudU45BimGb": {
+   "id": "spacex-backpack-securities",
+   "symbol": "SPCX",
+   "name": "SpaceX (Backpack Securities)",
+   "price": 132.29,
+   "change_24h": 1.18856,
+   "image": "https://coin-images.coingecko.com/coins/images/102173747/large/HbrI04tM_400x400.jpg?1781237061"
+  },
+  "G8LfyGVsjsLzetJ5RWZVAhMo4H9cb58ET1Z6gEZJQdPM": {
+   "id": "concierge-io",
+   "symbol": "AVA",
+   "name": "AVA (Travala)",
+   "price": 0.198172,
+   "change_24h": -1.24507,
+   "image": "https://coin-images.coingecko.com/coins/images/3014/large/AVA_Logo_160x160px_Black.png?1696503750"
+  },
+  "1zJX5gRnjLgmTpq5sVwkq69mNDQkCemqoasyjaPW6jm": {
+   "id": "kled-ai",
+   "symbol": "KLED",
+   "name": "Kled AI",
+   "price": 0.01364762,
+   "change_24h": 24.24287,
+   "image": "https://coin-images.coingecko.com/coins/images/56007/large/kled-logo.jpg?1748002176"
+  },
+  "7i5KKsX2weiTkry7jA4ZwSuXGhs5eJBEjY8vVxR4pfRx": {
+   "id": "stepn",
+   "symbol": "GMT",
+   "name": "GMT",
+   "price": 0.00433728,
+   "change_24h": -4.06389,
+   "image": "https://coin-images.coingecko.com/coins/images/23597/large/token-gmt-200x200.png?1703153841"
+  },
+  "Eg2ymQ2aQqjMcibnmTt8erC6Tvk9PVpJZCxvVPJz2agu": {
+   "id": "pumpcade",
+   "symbol": "PUMPCADE",
+   "name": "PUMPCADE",
+   "price": 0.01332429,
+   "change_24h": 6.60373,
+   "image": "https://coin-images.coingecko.com/coins/images/70626/large/pumpcade_logo.png?1762849104"
+  },
+  "FmysnoAQ7ifx3La6C7D9cM5tcpoTxEnakbnZPhrC2pJi": {
+   "id": "flock-2",
+   "symbol": "FLOCK",
+   "name": "FLOCK",
+   "price": 0.02497258,
+   "change_24h": 1.29363,
+   "image": "https://coin-images.coingecko.com/coins/images/53178/large/FLock_Token_Logo.png?1735561398"
+  },
+  "SLXdx4BUt2v9uJQNzWqSfzTJ9UKLUDsvxHFMEEdrfgq": {
+   "id": "solstice",
+   "symbol": "SLX",
+   "name": "Solstice",
+   "price": 0.02452501,
+   "change_24h": 3.35859,
+   "image": "https://coin-images.coingecko.com/coins/images/71128/large/slx.png?1779455873"
+  },
+  "Bn9oW3GVKQdgNJG5w5P53dbuZfUtAehwFAniZYry68T8": {
+   "id": "quantus",
+   "symbol": "QTC",
+   "name": "Quantus",
+   "price": 32.8,
+   "change_24h": -5.3557,
+   "image": "https://coin-images.coingecko.com/coins/images/102171910/large/Token_Icon.png?1791345433"
+  }
+ },
+ "insights": [
+  {
+   "id": "sol_vs_market",
+   "title": "SOL vs the market",
+   "text": "SOL beat the whole crypto market by 2.0 points in 24h (+0.3% vs -1.7% for total crypto market cap). Money is leaning toward Solana today.",
+   "short": "Money is leaning toward Solana today"
+  },
+  {
+   "id": "breadth",
+   "title": "How wide was the move",
+   "text": "38 of 109 liquid Solana coins rose (35%), median move -0.9%. More losers than winners, so even good picks had a headwind today.",
+   "short": "Breadth is weak: 71 of 109 liquid coins fell"
+  },
+  {
+   "id": "gainer_quality",
+   "title": "Who is leading",
+   "text": "Top gainer PORTAL +46.0%. 4 of the 5 top gainers are under $100M market cap. Small caps swing hard both ways, so treat big green numbers with care.",
+   "short": "The biggest pumps are small caps, so size positions with care"
+  },
+  {
+   "id": "sol_range",
+   "title": "SOL intraday range",
+   "text": "SOL traded between $58.63 and $61.09, a 4.2% range: a normal session.",
+   "short": "SOL had a normal session (4.2% high to low)"
+  },
+  {
+   "id": "trending",
+   "title": "Onchain attention",
+   "text": "5 of the 20 trending Solana pools are under 3 days old. Most of the attention is on pools that have been around for a while. PumpSwap hosts 14 of the 20. Buys made up 62% of their 24h trades, so buyers are in control.",
+   "short": "Onchain attention is on established pools",
+   "top_dex": "PumpSwap",
+   "top_dex_count": 14
+  },
+  {
+   "id": "new_pools",
+   "title": "New pool flood",
+   "text": "The 20 newest Solana pools appeared in about 1 minute, and 17 of them hold under $10K of liquidity. Thin pools are easy to push around, so most fresh launches are lottery tickets.",
+   "short": "New pools keep coming fast and 17 of 20 are thin, so be picky"
+  }
+ ],
+ "thread": [
+  "Solana daily recap, Dec 9, 2026 \ud83e\uddf5\n\nSOL $60.48 (+0.3% 24h)\nCrypto market cap $1.75T (-1.7%)\n38 of 109 liquid Solana coins finished green\n\nWhat the numbers say \ud83d\udc47",
+  "1/ The backdrop\n\nSOL beat the whole crypto market by 2.0 points in 24h (+0.3% vs -1.7% for total crypto market cap). Money is leaning toward Solana today.\n\nBTC dominance sits at 55.7%.",
+  "2/ Breadth\n\n38 of 109 liquid Solana coins rose (35%), median move -0.9%. More losers than winners, so even good picks had a headwind today.",
+  "3/ Top Solana gainers (24h)\n\nPORTAL +46.0% at $0.0178\nBAN +34.7% at $0.0522\nCLAUDIA +20.4% at $0.0154\nENA +13.4% at $0.1026\nSTAR +12.0% at $0.0353\n\n4 of the 5 top gainers are under $100M market cap. Small caps swing hard both ways, so treat big green numbers with care.",
+  "4/ Biggest Solana losers (24h)\n\nUP -25.2% at $0.1223\nSTRK -20.0% at $0.0427\nZAMA -8.4% at $0.0419\nWIF -7.9% at $0.1152\nARC -7.8% at $0.0287",
+  "5/ Onchain (GeckoTerminal data)\n\nTrending pools: 5 of 20 are under 3 days old, 14 trade on PumpSwap.\n\nNew pools: the 20 newest appeared in about 1 minute, and 17 hold under $10K of liquidity. Most fresh launches are lottery tickets.",
+  "6/ What it means\n\n\u2022 Money is leaning toward Solana today\n\u2022 Breadth is weak: 71 of 109 liquid coins fell\n\u2022 The biggest pumps are small caps, so size positions with care\n\nNot financial advice. Data provided by CoinGecko, on-chain data by GeckoTerminal."
+ ],
+ "video": "recap.mp4"
+}

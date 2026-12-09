@@ -1,0 +1,61 @@
+Solana daily recap, Dec 9, 2026 🧵
+
+SOL $60.48 (+0.3% 24h)
+Crypto market cap $1.75T (-1.7%)
+38 of 109 liquid Solana coins finished green
+
+What the numbers say 👇
+
+---
+
+1/ The backdrop
+
+SOL beat the whole crypto market by 2.0 points in 24h (+0.3% vs -1.7% for total crypto market cap). Money is leaning toward Solana today.
+
+BTC dominance sits at 55.7%.
+
+---
+
+2/ Breadth
+
+38 of 109 liquid Solana coins rose (35%), median move -0.9%. More losers than winners, so even good picks had a headwind today.
+
+---
+
+3/ Top Solana gainers (24h)
+
+PORTAL +46.0% at $0.0178
+BAN +34.7% at $0.0522
+CLAUDIA +20.4% at $0.0154
+ENA +13.4% at $0.1026
+STAR +12.0% at $0.0353
+
+4 of the 5 top gainers are under $100M market cap. Small caps swing hard both ways, so treat big green numbers with care.
+
+---
+
+4/ Biggest Solana losers (24h)
+
+UP -25.2% at $0.1223
+STRK -20.0% at $0.0427
+ZAMA -8.4% at $0.0419
+WIF -7.9% at $0.1152
+ARC -7.8% at $0.0287
+
+---
+
+5/ Onchain (GeckoTerminal data)
+
+Trending pools: 5 of 20 are under 3 days old, 14 trade on PumpSwap.
+
+New pools: the 20 newest appeared in about 1 minute, and 17 hold under $10K of liquidity. Most fresh launches are lottery tickets.
+
+---
+
+6/ What it means
+
+• Money is leaning toward Solana today
+• Breadth is weak: 71 of 109 liquid coins fell
+• The biggest pumps are small caps, so size positions with care
+
+Not financial advice. Data provided by CoinGecko, on-chain data by GeckoTerminal.

@@ -1,0 +1,74 @@
+Verification of 2026-12-12 recap against raw CoinGecko responses in raw/2026-12-12/
+generated_at 2026-12-12T14:47:55+00:00 · api plan public (keyless)
+
+[OK ] SOL price (markets.current_price): recap=58.13 raw=58.13
+[OK ] SOL 24h % (markets.price_change_percentage_24h): recap=3.1696 raw=3.1696
+[OK ] Total market cap USD (global.total_market_cap.usd): recap=1781928492922.565 raw=1781928492922.565
+[OK ] Market cap 24h % (global.market_cap_change_percentage_24h_usd): recap=-0.3027467223315206 raw=-0.3027467223315206
+[OK ] BTC dominance (global.market_cap_percentage.btc): recap=54.50797699943267 raw=54.50797699943267
+[OK ] SOL 24h high (max OHLC high): recap=58.29 raw=58.29
+[OK ] SOL 24h low (min OHLC low): recap=55.98 raw=55.98
+[OK ] Liquid Solana coins counted: recap=102 raw=102
+[OK ] Coins up 24h: recap=80 raw=80
+[OK ] Coins down 24h: recap=22 raw=22
+[OK ] Median 24h move: recap=1.6572200000000001 raw=1.6572200000000001
+[OK ] gainer STONK price: recap=0.056153 raw=0.056153
+[OK ] gainer STONK 24h %: recap=14.48428 raw=14.48428
+[OK ] gainer STONK 24h volume >= min: recap=True raw=True
+[OK ] gainer META price: recap=1.97 raw=1.97
+[OK ] gainer META 24h %: recap=12.72951 raw=12.72951
+[OK ] gainer META 24h volume >= min: recap=True raw=True
+[OK ] gainer PEAQ price: recap=0.02020332 raw=0.02020332
+[OK ] gainer PEAQ 24h %: recap=10.54988 raw=10.54988
+[OK ] gainer PEAQ 24h volume >= min: recap=True raw=True
+[OK ] gainer BIRB price: recap=0.061552 raw=0.061552
+[OK ] gainer BIRB 24h %: recap=7.76796 raw=7.76796
+[OK ] gainer BIRB 24h volume >= min: recap=True raw=True
+[OK ] gainer BAN price: recap=0.053674 raw=0.053674
+[OK ] gainer BAN 24h %: recap=7.19416 raw=7.19416
+[OK ] gainer BAN 24h volume >= min: recap=True raw=True
+[OK ] loser BLESS price: recap=0.01219562 raw=0.01219562
+[OK ] loser BLESS 24h %: recap=-16.53309 raw=-16.53309
+[OK ] loser BLESS 24h volume >= min: recap=True raw=True
+[OK ] loser PORTAL price: recap=0.01918513 raw=0.01918513
+[OK ] loser PORTAL 24h %: recap=-12.60643 raw=-12.60643
+[OK ] loser PORTAL 24h volume >= min: recap=True raw=True
+[OK ] loser FIGHT price: recap=0.03088566 raw=0.03088566
+[OK ] loser FIGHT 24h %: recap=-12.13029 raw=-12.13029
+[OK ] loser FIGHT 24h volume >= min: recap=True raw=True
+[OK ] loser WOO price: recap=0.01187611 raw=0.01187611
+[OK ] loser WOO 24h %: recap=-11.83589 raw=-11.83589
+[OK ] loser WOO 24h volume >= min: recap=True raw=True
+[OK ] loser STRK price: recap=0.03831107 raw=0.03831107
+[OK ] loser STRK 24h %: recap=-8.82341 raw=-8.82341
+[OK ] loser STRK 24h volume >= min: recap=True raw=True
+[OK ] Top 5 gainers are the 5 highest 24h moves: recap=['stonk-3', 'meta-2-2', 'peaq-2', 'moonbirds', 'comedian'] raw=['stonk-3', 'meta-2-2', 'peaq-2', 'moonbirds', 'comedian']
+[OK ] Top 5 losers are the 5 lowest 24h moves: recap=['bless-2', 'portal-2', 'fight-2', 'woo-network', 'starknet'] raw=['bless-2', 'portal-2', 'fight-2', 'woo-network', 'starknet']
+[OK ] Trending pools count: recap=20 raw=20
+[OK ] Trending pools under 72h old: recap=7 raw=7
+[OK ] pool Punch / SOL 24h volume: recap=5004840.47872385 raw=5004840.47872385
+[OK ] pool BEAT / SOL 24h volume: recap=7089588.87501923 raw=7089588.87501923
+[OK ] pool CALYPSO / ANT 24h volume: recap=7493856.15273034 raw=7493856.15273034
+[OK ] pool PENGUIN / SOL 24h volume: recap=432541.169582718 raw=432541.169582718
+[OK ] pool TWO / SOL 24h volume: recap=1507843.81813091 raw=1507843.81813091
+[OK ] pool TA / SOL 24h volume: recap=4546196.64128825 raw=4546196.64128825
+[OK ] pool QEPE / WBTC 24h volume: recap=468380.519512751 raw=468380.519512751
+[OK ] pool PONKE / SOL 24h volume: recap=1455044.35305871 raw=1455044.35305871
+[OK ] pool PUNCH / STONK 24h volume: recap=408904.544440586 raw=408904.544440586
+[OK ] pool mihao / SOL 24h volume: recap=395020.024268913 raw=395020.024268913
+[OK ] pool Aliens / SOL 24h volume: recap=85244.677739101 raw=85244.677739101
+[OK ] pool AgenC / SOL 24h volume: recap=211573.998803045 raw=211573.998803045
+[OK ] pool CLAUDIA / SOL 24h volume: recap=616022.336365186 raw=616022.336365186
+[OK ] pool JOB / SOL 24h volume: recap=1064894.6407524 raw=1064894.6407524
+[OK ] pool パンチ / SOL 24h volume: recap=514780.008189633 raw=514780.008189633
+[OK ] pool MERKLE / SOL 24h volume: recap=357560.56938983 raw=357560.56938983
+[OK ] pool Punch / SOL 24h volume: recap=1765043.17693064 raw=1765043.17693064
+[OK ] pool LDR / SOL 24h volume: recap=98073.5730009301 raw=98073.5730009301
+[OK ] pool ZEC / SOL 24h volume: recap=4738837.2607181 raw=4738837.2607181
+[OK ] pool DOOD / USDC 24h volume: recap=673828.625617167 raw=673828.625617167
+[OK ] Trending pools per DEX: recap={'pumpswap': 14, 'raydium': 4, 'meteora': 1, 'orca': 1} raw={'pumpswap': 14, 'raydium': 4, 'meteora': 1, 'orca': 1}
+[OK ] New pools window (minutes): recap=0.7 raw=0.7
+[OK ] New pools under $10K liquidity: recap=18 raw=18
+[OK ] thread numbers explained by raw data: all
+
+69 checks passed, 0 failed
